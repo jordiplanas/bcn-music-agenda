@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-21T13:18:15.685Z",
+  "generatedAt": "2026-11-22T13:09:03.205Z",
   "counts": {
-    "robadors": 18,
+    "robadors": 22,
     "deskomunal": 1,
-    "diobar": 9,
+    "diobar": 14,
     "marula": 3,
     "lanau": 58,
     "heliogabal": 40,
@@ -13,83 +13,6 @@
     "cat": "http://www.tradicionarius.cat/ca/programacio -> HTTP 404"
   },
   "events": [
-    {
-      "id": "la-nau-los-vecinos-de-manue-2026-11-21",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "LOS VECINOS DE MANUÉ",
-      "start": "2026-11-21T12:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/los-vecinos-de-manue-21-11-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/3f0c3bb3-238f-4489-8d0b-c0c0d6726687-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-sarsale-ramon-pinas-alicia-reyes-albert-pons-oscar-puig-2026-11-21",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "«SARSALE» RAMON PIÑAS . ALICIA REYES . ALBERT PONS . OSCAR PUIG",
-      "start": "2026-11-21T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/sarsale-ramon-pinas-alicia-reyes-albert-pons-oscar-puig/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/10/21-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "l-heliogabal-mirena-kiu-2026-11-21",
-      "venue": "L'Heliogàbal",
-      "venueUrl": "https://www.heliogabal.com",
-      "title": "Mirena Kiu",
-      "start": "2026-11-21T20:30:00.000Z",
-      "url": "https://www.heliogabal.com/mirena-kiu/",
-      "image": "https://www.heliogabal.com/wp-content/uploads/2026/10/Kiu-Mirena-Nafarrate-1.jpeg",
-      "price": "10€",
-      "source": "html-text-pattern"
-    },
-    {
-      "id": "la-vol-entrades-exhaurides-chavalada-sound-presenta-nepal-nepal-2026-11-21",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "(Entrades exhaurides) Chavalada Sound presenta: Nepal Nepal",
-      "start": "2026-11-21T20:30:00.000Z",
-      "url": "https://salavol.com/agenda/nepal-nepal",
-      "image": null,
-      "price": "15/18€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-javi-cantero-2026-11-21",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "JAVI CANTERO",
-      "start": "2026-11-21T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/javi-cantero-21-11-2026-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/JaviCantero-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "diobar-niem-nitai-en-diobar-2026-11-21",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Niem Nitai en Diobar!",
-      "start": "2026-11-21T22:00:00.000Z",
-      "url": "https://diobarbcn.com/event/niem-nitai-en-diobar/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/602f9161a60cf851d93473ed5e245fede7613319/event_gallery_WhatsApp_Image_2026-10-31_at_23.00.17.jpeg?v=1793808754",
-      "price": "10.32€",
-      "source": "jsonld"
-    },
-    {
-      "id": "la-nau-quintal-delas-2026-11-22",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "QUINTAL DELAS",
-      "start": "2026-11-22T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/quintal-delas-22-11-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Quintal-1-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
     {
       "id": "la-nau-telefunka-2026-11-22",
       "venue": "La Nau",
@@ -531,6 +454,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "diobar-doble-o-nada-run-dogs-invitados-2026-12-03",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Doble o Nada:::: Run Dogs + Invitados",
+      "start": "2026-12-03T20:00:00.000Z",
+      "url": "https://diobarbcn.com/event/run-dogs-invitados/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/4ed9d47b5f7080dd4888ba2a152de950bae3a43c/event_gallery_Cartel_punk_RUN_DOGS_en_azul_y_negro.png?v=1794914211",
+      "price": "8.26€",
+      "source": "jsonld"
+    },
+    {
       "id": "l-heliogabal-markos-garcia-platz-2026-12-03",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -630,6 +564,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "diobar-doble-o-nada-boletaire-vultures-2026-12-10",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Doble o Nada :::: Boletaire + Vultures",
+      "start": "2026-12-10T20:00:00.000Z",
+      "url": "https://diobarbcn.com/event/boletaire-vultures/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/2088b254a0e7fc3d45af666d8539e4d1f0cb3df9/event_gallery_AFICHE_VULTURES.png?v=1794910010",
+      "price": "7.23€",
+      "source": "jsonld"
+    },
+    {
       "id": "la-nau-mamas-gun-uk-2026-12-10",
       "venue": "La Nau",
       "venueUrl": "https://lanaubarcelona.es",
@@ -661,6 +606,17 @@
       "image": null,
       "price": "14/16€",
       "source": "html-selectors"
+    },
+    {
+      "id": "diobar-new-album-phil-van-dam-the-modern-preachers-the-basement-tapes-233-2026-12-11",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "New Album!! Phil Van Dam & The Modern Preachers ::: «The Basement Tapes #233»",
+      "start": "2026-12-11T19:30:00.000Z",
+      "url": "https://diobarbcn.com/event/phil-van-dam-lucidreams/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/8306d2694d43e628865fa7121831c8e8a4d54ad1/event_gallery_Presentaci%C3%B3n_del_%C3%A1lbum_Lucidreams.png?v=1794998089",
+      "price": "7.23€",
+      "source": "jsonld"
     },
     {
       "id": "l-heliogabal-malanima-2026-12-11",
@@ -740,6 +696,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "diobar-alta-jam-zapada-show-de-rock-argentino-2026-12-13",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Alta Jam (zapada show de rock argentino)",
+      "start": "2026-12-13T18:30:00.000Z",
+      "url": "https://diobarbcn.com/event/alta-jam-zapada-diciembre/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/48eda486b80670a37cd926212e7420b201a71420/event_gallery_WhatsApp_Image_2026-11-05_at_09.05.46.jpeg?v=1793866011",
+      "price": "6.2€",
+      "source": "jsonld"
+    },
+    {
       "id": "la-nau-moses-yoofee-trio-2026-12-14",
       "venue": "La Nau",
       "venueUrl": "https://lanaubarcelona.es",
@@ -817,6 +784,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "diobar-clash-city-rockers-the-basement-tapes-234-2026-12-18",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Clash City Rockers::: «The Basement Tapes #234»",
+      "start": "2026-12-18T20:00:00.000Z",
+      "url": "https://diobarbcn.com/event/city-rockers-the-basement-tapes-234/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/860c8b35f102b1596cf7f14b6bf8fc91ba25c93d/event_gallery_AFICHE_18-12_CLASH_CITY.png?v=1794909394",
+      "price": "8.26€",
+      "source": "jsonld"
+    },
+    {
       "id": "la-vol-humo-internacional-presenta-from-2026-12-18",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -848,6 +826,17 @@
       "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/Sabana-Toni-Miralles-i-Mestre-1.png",
       "price": "10€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "diobar-trio-feta-orquesta-en-diobar-2026-12-19",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Trio Feta Orquesta en Diobar!",
+      "start": "2026-12-19T22:30:00.000Z",
+      "url": "https://diobarbcn.com/event/trio-feta-en-diobar/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/36c744112941c043eab2095895a50331addc1f99/event_gallery_Cartel_Grunge_de_Tr%C3%ADo_Feta_en_Diobar.png?v=1794921845",
+      "price": "12.38€",
+      "source": "jsonld"
     },
     {
       "id": "la-nau-rock-en-familia-descubriendo-a-extremoduro-2026-12-20",
@@ -1462,6 +1451,17 @@
       "start": "2027-11-18T21:00:00.000Z",
       "url": "https://lanaubarcelona.es/ca/agenda/proyecto-gomez-casa-18-11-2026/",
       "image": "https://lanaubarcelona.es/wp-content/uploads/Barcelona_1080x1080-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-nau-mt-jones-uk-2027-11-19",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "MT JONES (UK)",
+      "start": "2027-11-19T20:30:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/mt-jones-uk-19-11-2026-2/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/MTJones-260x260.jpg",
       "price": null,
       "source": "html-selectors"
     }
