@@ -1,62 +1,18 @@
 {
-  "generatedAt": "2026-11-22T13:09:03.205Z",
+  "generatedAt": "2026-11-23T15:46:30.899Z",
   "counts": {
-    "robadors": 22,
-    "deskomunal": 1,
-    "diobar": 14,
+    "robadors": 18,
+    "deskomunal": 2,
+    "diobar": 12,
     "marula": 3,
     "lanau": 58,
     "heliogabal": 40,
-    "vol": 201
+    "vol": 202
   },
   "errors": {
     "cat": "http://www.tradicionarius.cat/ca/programacio -> HTTP 404"
   },
   "events": [
-    {
-      "id": "la-nau-telefunka-2026-11-22",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "TELEFUNKA",
-      "start": "2026-11-22T12:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/telefunka-10-10-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/telefunka_vermut_sonor_22nov-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "diobar-pena-argentina-expansion-folclore-santiagueno-2026-11-22",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Peña Argentina Expansión - Folclore Santiagueño",
-      "start": "2026-11-22T17:00:00.000Z",
-      "url": "https://diobarbcn.com/event/pena-argentina-expansion-folclore-santiagueno/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/b4ccbfb51031f3fa2549b1eb4779085dc6541587/event_gallery_CARTEL_PE%C3%91A_FOLCLORICA_22NOV.png?v=1793978068",
-      "price": "8.26€",
-      "source": "jsonld"
-    },
-    {
-      "id": "23robadors-antonio-de-carlota-susana-escoda-sergio-barroso-oscar-soriano-2026-11-22",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "ANTONIO DE CARLOTA . SUSANA ESCODA . SERGIO BARROSO . OSCAR SORIANO",
-      "start": "2026-11-22T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/antonio-de-carlota-susana-escoda-oscar-soriano/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/10/22-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "marula-cafe-j-glytta-2026-11-23",
-      "venue": "Marula Café",
-      "venueUrl": "https://marulacafe.com",
-      "title": "J Glytta",
-      "start": "2026-11-23T00:00:00.000Z",
-      "url": "https://marulacafe.com/evento/j-glytta-2/",
-      "image": "https://marulacafe.com/wp-content/uploads/2025/06/dj-yulie-marula-cafe.jpeg",
-      "price": "9€",
-      "source": "html-text-pattern"
-    },
     {
       "id": "23robadors-cristina-lopez-aina-nunez-melodie-gimard-isabelle-laundenbach-2026-11-23",
       "venue": "23Robadors",
@@ -78,17 +34,6 @@
       "image": "https://lanaubarcelona.es/wp-content/uploads/Barcelona-web-260x260.jpg",
       "price": null,
       "source": "html-selectors"
-    },
-    {
-      "id": "diobar-milonga-gitana-rusa-8211-un-encuentro-de-tango-2026-11-23",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Milonga Gitana Rusa &#8211; Un encuentro de tango",
-      "start": "2026-11-23T21:00:00.000Z",
-      "url": "https://diobarbcn.com/event/milonga-gitana-rusa4/",
-      "image": "http://diobarbcn.com/wp-content/uploads/2026/10/image-21-10-26-10-38.jpeg",
-      "price": null,
-      "source": "jsonld"
     },
     {
       "id": "23robadors-efecto-mandira-w-julia-de-leon-nico-lozano-adam-fons-koldo-munne-jan-martinez-andreu-roman-hector-sancha-marc-puyuelo-pere-canosa-bart-barenghi-2026-11-23",
@@ -117,7 +62,7 @@
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
       "title": "Michel Cloup Trio + Tiger Menja Zebra",
-      "start": "2026-11-24T19:45:00.000Z",
+      "start": "2026-11-24T19:15:00.000Z",
       "url": "https://salavol.com/agenda/michel-cloup-trio-2026",
       "image": null,
       "price": "14/17€",
@@ -273,7 +218,7 @@
       "title": "Latin Underground! ::: La Porteña y Los Piratas + Nautas Loops",
       "start": "2026-11-27T21:00:00.000Z",
       "url": "https://diobarbcn.com/event/la-portena-y-los-piratas-nautas-loops/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/6dbaef96184f613d672ba1f0b766b50054c7a225/event_gallery_PORTE%C3%91A_Y_NAUTAS_AFICHE.png?v=1793616454",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/6dbaef96184f613d672ba1f0b766b50054c7a225/event_gallery_PORTE%C3%91A_Y_NAUTAS_AFICHE.png?v=1795442350",
       "price": "8.26€",
       "source": "jsonld"
     },
@@ -606,6 +551,17 @@
       "image": null,
       "price": "14/16€",
       "source": "html-selectors"
+    },
+    {
+      "id": "la-deskomunal-ultima-volta-labulla-2026-12-11",
+      "venue": "La Deskomunal",
+      "venueUrl": "https://ladeskomunal.coop",
+      "title": "ÚLTIMA VOLTA: LaBulla",
+      "start": "2026-12-11T00:00:00.000Z",
+      "url": "https://ladeskomunal.coop/agenda/ultima-volta-labulla/",
+      "image": "https://ladeskomunal.coop/wp-content/uploads/2026/10/12-11-S-la-bulla-scaled.png",
+      "price": null,
+      "source": "jsonld"
     },
     {
       "id": "diobar-new-album-phil-van-dam-the-modern-preachers-the-basement-tapes-233-2026-12-11",
@@ -1433,6 +1389,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "la-vol-pes-mort-enuig-gripau-2027-05-28",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Pes mort + Enuig + Gripau",
+      "start": "2027-05-28T19:00:00.000Z",
+      "url": "https://salavol.com/agenda/pes-mort-enuig-gripau",
+      "image": null,
+      "price": "6/8€",
+      "source": "html-selectors"
+    },
+    {
       "id": "la-nau-belako-2027-10-30",
       "venue": "La Nau",
       "venueUrl": "https://lanaubarcelona.es",
@@ -1462,6 +1429,28 @@
       "start": "2027-11-19T20:30:00.000Z",
       "url": "https://lanaubarcelona.es/ca/agenda/mt-jones-uk-19-11-2026-2/",
       "image": "https://lanaubarcelona.es/wp-content/uploads/MTJones-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-nau-fes-t-pau-2027-11-20",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "Fes(t) Pau",
+      "start": "2027-11-20T20:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/fest-pau-20-11-2026/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/Festa-Pau_web-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-nau-los-vecinos-de-manue-2027-11-21",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "LOS VECINOS DE MANUÉ",
+      "start": "2027-11-21T12:30:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/los-vecinos-de-manue-21-11-2026/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/3f0c3bb3-238f-4489-8d0b-c0c0d6726687-260x260.jpg",
       "price": null,
       "source": "html-selectors"
     }
