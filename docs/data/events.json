@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-23T15:46:30.899Z",
+  "generatedAt": "2026-11-24T15:38:38.345Z",
   "counts": {
-    "robadors": 18,
+    "robadors": 16,
     "deskomunal": 2,
     "diobar": 12,
     "marula": 3,
-    "lanau": 58,
+    "lanau": 54,
     "heliogabal": 40,
     "vol": 202
   },
@@ -13,50 +13,6 @@
     "cat": "http://www.tradicionarius.cat/ca/programacio -> HTTP 404"
   },
   "events": [
-    {
-      "id": "23robadors-cristina-lopez-aina-nunez-melodie-gimard-isabelle-laundenbach-2026-11-23",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "CRISTINA LOPEZ . AINA NUÑEZ . MELODIE GIMARD . ISABELLE LAUNDENBACH",
-      "start": "2026-11-23T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/cristina-lopez-aina-nunez-melodie-gimard-isabelle-laundenbach/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/23-FWW.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "la-nau-flotsam-and-jetsam-2026-11-23",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "FLOTSAM AND JETSAM",
-      "start": "2026-11-23T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/flotsam-and-jetsam-23-11-2026-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Barcelona-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-efecto-mandira-w-julia-de-leon-nico-lozano-adam-fons-koldo-munne-jan-martinez-andreu-roman-hector-sancha-marc-puyuelo-pere-canosa-bart-barenghi-2026-11-23",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "EFECTO MANDIRA w/ JULIA DE LEON . NICO LOZANO . ADAM FONS . KOLDO MUNNÉ . JAN MARTINEZ . ANDREU ROMAN . HECTOR SANCHA . MARC PUYUELO . PERE CANOSA . BART BARENGHI",
-      "start": "2026-11-23T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/efecto-mandira-w-julia-de-leon-nico-lozano-adam-fons-koldo-munne-jan-martinez-andreu-roman-hector-sancha-marc-puyuelo-pere-canosa-bart-barenghi/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/23-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "marula-cafe-j-glytta-2026-11-24",
-      "venue": "Marula Café",
-      "venueUrl": "https://marulacafe.com",
-      "title": "J Glytta",
-      "start": "2026-11-24T00:00:00.000Z",
-      "url": "https://marulacafe.com/evento/j-glytta-6/",
-      "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
-      "price": "9€",
-      "source": "html-text-pattern"
-    },
     {
       "id": "la-vol-michel-cloup-trio-tiger-menja-zebra-2026-11-24",
       "venue": "La Vol",
@@ -119,7 +75,7 @@
       "title": "Doble o Nada :::: Not Again + Fracàs",
       "start": "2026-11-26T19:00:00.000Z",
       "url": "https://diobarbcn.com/event/doble-o-nada-not-again-fracas/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/10dd36cacbcc7dd677ca20aa957644098fff7dfd/event_gallery_WhatsApp_Image_2026-10-25_at_23.27.31.jpeg?v=1793356280",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/10dd36cacbcc7dd677ca20aa957644098fff7dfd/event_gallery_WhatsApp_Image_2026-10-25_at_23.27.31.jpeg?v=1795521378",
       "price": "6.2€",
       "source": "jsonld"
     },
@@ -190,6 +146,17 @@
       "source": "jsonld"
     },
     {
+      "id": "la-nau-music-urban-circuit-2026-11-27",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "MUSIC URBAN CIRCUIT",
+      "start": "2026-11-27T00:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/music-urban-circuit-27-11-2026/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/MUC-1-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
       "id": "l-heliogabal-maria-fort-d-8217-marius-2026-11-27",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -218,7 +185,7 @@
       "title": "Latin Underground! ::: La Porteña y Los Piratas + Nautas Loops",
       "start": "2026-11-27T21:00:00.000Z",
       "url": "https://diobarbcn.com/event/la-portena-y-los-piratas-nautas-loops/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/6dbaef96184f613d672ba1f0b766b50054c7a225/event_gallery_PORTE%C3%91A_Y_NAUTAS_AFICHE.png?v=1795442350",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/6dbaef96184f613d672ba1f0b766b50054c7a225/event_gallery_WhatsApp_Image_2026-11-23_at_13.25.22.jpeg?v=1795514027",
       "price": "8.26€",
       "source": "jsonld"
     },
@@ -306,7 +273,7 @@
       "title": "Mythical Musicals",
       "start": "2026-11-29T18:00:00.000Z",
       "url": "https://diobarbcn.com/event/mythical-musicals/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/98bdf4723b87d79c8f831e157937e0e8832dc321/event_gallery_Mythical_Musicals_Entradium.jpg?v=1794224452",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/98bdf4723b87d79c8f831e157937e0e8832dc321/event_gallery_Mythical_Musicals_Entradium.jpg?v=1795510957",
       "price": "14.45€",
       "source": "jsonld"
     },
@@ -498,6 +465,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "marula-cafe-j-glytta-2026-12-08",
+      "venue": "Marula Café",
+      "venueUrl": "https://marulacafe.com",
+      "title": "J Glytta",
+      "start": "2026-12-08T00:30:00.000Z",
+      "url": "https://marulacafe.com/evento/j-glytta/",
+      "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
+      "price": "9€",
+      "source": "html-text-pattern"
+    },
+    {
       "id": "la-vol-aqet-suc-ulls-secs-2026-12-09",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -652,6 +630,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "la-nau-embalae-2026-12-13",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "EMBALAÊ",
+      "start": "2026-12-13T12:30:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/embalae-13-12-2026/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/event_m_WhatsApp_Image_2026-11-21_at_11.37.07-2-255x260.jpeg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
       "id": "diobar-alta-jam-zapada-show-de-rock-argentino-2026-12-13",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -782,6 +771,17 @@
       "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/Sabana-Toni-Miralles-i-Mestre-1.png",
       "price": "10€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "la-nau-la-yumiband-2026-12-19",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "LA YUMIBAND",
+      "start": "2026-12-19T21:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/la-yumiband-19-12-2026/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/YUMITUS-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
     },
     {
       "id": "diobar-trio-feta-orquesta-en-diobar-2026-12-19",
@@ -1125,6 +1125,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "la-nau-oscar-jerome-2027-03-03",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "OSCAR JEROME",
+      "start": "2027-03-03T20:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/oscar-jerome-03-03-2027/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/Oscar-Jerome-web-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
       "id": "la-nau-reytons-2027-03-04",
       "venue": "La Nau",
       "venueUrl": "https://lanaubarcelona.es",
@@ -1407,50 +1418,6 @@
       "start": "2027-10-30T00:00:00.000Z",
       "url": "https://lanaubarcelona.es/ca/agenda/belako-30-10-2027-2/",
       "image": "https://lanaubarcelona.es/wp-content/uploads/CARTEL-BARCELONA-800-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-proyecto-gomez-casa-2027-11-18",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "PROYECTO GOMEZ CASA",
-      "start": "2027-11-18T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/proyecto-gomez-casa-18-11-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Barcelona_1080x1080-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-mt-jones-uk-2027-11-19",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "MT JONES (UK)",
-      "start": "2027-11-19T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/mt-jones-uk-19-11-2026-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/MTJones-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-fes-t-pau-2027-11-20",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "Fes(t) Pau",
-      "start": "2027-11-20T20:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/fest-pau-20-11-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Festa-Pau_web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-los-vecinos-de-manue-2027-11-21",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "LOS VECINOS DE MANUÉ",
-      "start": "2027-11-21T12:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/los-vecinos-de-manue-21-11-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/3f0c3bb3-238f-4489-8d0b-c0c0d6726687-260x260.jpg",
       "price": null,
       "source": "html-selectors"
     }
