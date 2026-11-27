@@ -1,83 +1,28 @@
 {
-  "generatedAt": "2026-11-26T14:49:44.996Z",
+  "generatedAt": "2026-11-27T14:48:47.210Z",
   "counts": {
-    "robadors": 26,
+    "robadors": 32,
     "deskomunal": 3,
-    "diobar": 17,
+    "diobar": 16,
     "marula": 2,
     "lanau": 57,
     "heliogabal": 40,
-    "vol": 202
+    "vol": 204
   },
   "errors": {
     "cat": "http://www.tradicionarius.cat/ca/programacio -> HTTP 404"
   },
   "events": [
     {
-      "id": "diobar-doble-o-nada-not-again-fracas-2026-11-26",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Doble o Nada :::: Not Again + Fracàs",
-      "start": "2026-11-26T19:00:00.000Z",
-      "url": "https://diobarbcn.com/event/doble-o-nada-not-again-fracas/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/10dd36cacbcc7dd677ca20aa957644098fff7dfd/event_gallery_WhatsApp_Image_2026-10-25_at_23.27.31.jpeg?v=1795690054",
-      "price": "6.2€",
-      "source": "jsonld"
-    },
-    {
-      "id": "la-vol-bar-llorenc-dolores-jaume-2026-11-26",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Bar Llorenç + Dolores Jaume",
-      "start": "2026-11-26T19:45:00.000Z",
-      "url": "https://salavol.com/agenda/bar-llorenc-dolores-jaume",
-      "image": null,
-      "price": "12/15€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "l-heliogabal-isatofu-2026-11-26",
-      "venue": "L'Heliogàbal",
-      "venueUrl": "https://www.heliogabal.com",
-      "title": "IsaTofu",
-      "start": "2026-11-26T20:30:00.000Z",
-      "url": "https://www.heliogabal.com/isatofu/",
-      "image": "https://www.heliogabal.com/wp-content/uploads/2026/10/IsaTofu-IsaTofu-1-scaled.jpg",
-      "price": "8€",
-      "source": "html-text-pattern"
-    },
-    {
-      "id": "la-nau-romare-live-2026-11-26",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "ROMARE (Live)",
-      "start": "2026-11-26T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/romare-live-26-11-2026-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/ROMARE_web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-deskomunal-ultima-volta-groogy-rude-revenja-2026-11-27",
-      "venue": "La Deskomunal",
-      "venueUrl": "https://ladeskomunal.coop",
-      "title": "ÚLTIMA VOLTA: GROOGY RUDE + REVENJA",
-      "start": "2026-11-27T00:00:00.000Z",
-      "url": "https://ladeskomunal.coop/agenda/ultima-volta-groogy-rude-revenja/",
-      "image": "https://ladeskomunal.coop/wp-content/uploads/2026/10/11-27-C-Groggy-revenja-scaled.png",
-      "price": null,
-      "source": "jsonld"
-    },
-    {
-      "id": "la-nau-music-urban-circuit-2026-11-27",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "MUSIC URBAN CIRCUIT",
-      "start": "2026-11-27T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/music-urban-circuit-27-11-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/MUC-1-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
+      "id": "23robadors-lidia-mora-vanesa-cortes-mar-cobo-ainhoa-lara-berta-villa-mariana-galarza-angela-zarzuela-2026-11-27",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "LIDIA MORA . VANESA CORTES . MAR COBO . AINHOA LARA . BERTA VILLA . MARIANA GALARZA . ANGELA ZARZUELA",
+      "start": "2026-11-27T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/lidia-mora-vanesa-cortes-mar-cobo-ainhoa-lara-berta-vila-mariana-galarza-angela-zarzuela/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/27-FWW-1.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "l-heliogabal-maria-fort-d-8217-marius-2026-11-27",
@@ -113,6 +58,17 @@
       "source": "jsonld"
     },
     {
+      "id": "23robadors-marti-mitjavila-quartet-w-rai-paz-mauro-battisti-christiano-smith-2026-11-27",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "MARTI MITJAVILA QUARTET w/ RAI PAZ . MAURO BATTISTI . CHRISTIANO SMITH",
+      "start": "2026-11-27T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/marti-mitjavila-quartet-w-rai-paz-mauro-battisti-christiano-smith/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/27-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "la-nau-mia-salazar-2026-11-28",
       "venue": "La Nau",
       "venueUrl": "https://lanaubarcelona.es",
@@ -144,6 +100,17 @@
       "image": null,
       "price": "12/15€",
       "source": "html-selectors"
+    },
+    {
+      "id": "23robadors-magda-mane-alicia-reyes-toni-abellan-sergio-di-finizio-2026-11-28",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "MAGDA MAÑE . ALICIA REYES . TONI ABELLAN . SERGIO DI FINIZIO",
+      "start": "2026-11-28T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/magda-mane-alicia-reyes-toni-abellan-sergio-di-finizio/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/28-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "diobar-wedge-en-bcn-2026-11-28",
@@ -179,6 +146,17 @@
       "source": "jsonld"
     },
     {
+      "id": "23robadors-saray-perez-ariadna-pajaro-agustin-cabrera-javier-de-la-rosa-2026-11-29",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "SARAY PEREZ . ARIADNA PAJARO . AGUSTIN CABRERA . JAVIER DE LA ROSA",
+      "start": "2026-11-29T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/saray-perez-ariadna-pajaro-agustin-cabrera-javier-de-la-rosa/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/29-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "la-deskomunal-risk-it-breathing-go-veterans-2026-11-30",
       "venue": "La Deskomunal",
       "venueUrl": "https://ladeskomunal.coop",
@@ -201,6 +179,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-ana-lorenzo-mar-cobo-karlos-nao-javier-de-la-rosa-2026-11-30",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "ANA LORENZO . MAR COBO . KARLOS NAO . JAVIER DE LA ROSA",
+      "start": "2026-11-30T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/ana-lorenzo-mar-cobo-karlos-nao-javier-de-la-rosa/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/30-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "diobar-milonga-gitana-rusa-8211-un-encuentro-de-tango-2026-11-30",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -212,6 +201,17 @@
       "source": "jsonld"
     },
     {
+      "id": "23robadors-sara-lilu-alesander-pena-ot-granados-enric-fuster-2026-11-30",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "SARA LILU . ALESANDER PEÑA . OT GRANADOS . ENRIC FUSTER",
+      "start": "2026-11-30T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/sara-lilu-alesander-pena-ot-granados-enric-fuster/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/30-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "marula-cafe-j-glytta-2026-12-01",
       "venue": "Marula Café",
       "venueUrl": "https://marulacafe.com",
@@ -221,6 +221,39 @@
       "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
       "price": "9€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "23robadors-david-sanchez-violeta-barrio-pablo-marin-oscar-puig-2026-12-01",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "DAVID SANCHEZ . VIOLETA BARRIO . PABLO MARIN . OSCAR PUIG",
+      "start": "2026-12-01T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/david-sanchez-violeta-barrio-pablo-marin-oscar-puig/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/1-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-din6-w-petar-terziev-diego-nogueira-eric-abril-david-llop-juan-david-velasco-sergi-campos-2026-12-01",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "DIN6 w/ PETAR TERZIEV . DIEGO NOGUEIRA . ERIC ABRIL . DAVID LLOP . JUAN DAVID VELASCO . SERGI CAMPOS",
+      "start": "2026-12-01T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/din6-w-petar-terziev-diego-nogueira-eric-abril-david-llop-juan-david-velasco-sergi-campos/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/1-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-around-the-space-band-2026-12-02",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "AROUND THE SPACE BAND",
+      "start": "2026-12-02T21:00:00.000Z",
+      "url": "https://23robadors.com/calendari/around-the-space-band-3/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/10/LA-JAM.jpg",
+      "price": "5€",
+      "source": "tribe-events-api"
     },
     {
       "id": "la-nau-marco-castello-live-band-2026-12-02",
@@ -245,6 +278,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-laura-mateo-ariadna-pajaro-karlos-nao-javier-de-la-rosa-2026-12-03",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "LAURA MATEO . ARIADNA PAJARO . KARLOS NAO . JAVIER DE LA ROSA,  ,",
+      "start": "2026-12-03T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/laura-mateo-ariadna-pajaro-karlos-nao-javier-de-la-rosa/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/3-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "diobar-doble-o-nada-run-dogs-invitados-2026-12-03",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -265,6 +309,17 @@
       "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/Markos-Garcia-1-scaled.jpg",
       "price": "8€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "23robadors-michael-vitali-group-w-miguel-villar-danilo-tarso-manel-fortia-2026-12-03",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "MICHAEL VITALI GROUP w/ MIGUEL VILLAR . DANILO TARSO . MANEL FORTIA",
+      "start": "2026-12-03T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/michael-vitali-group-w-miguel-villar-danilo-tarso-manel-fortia/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/3-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "la-nau-gran-gaitazo-2026-2026-12-04",
@@ -289,6 +344,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-los-flamencorros-antonio-ramirez-mari-la-sevillana-nito-chus-tobalo-2026-12-04",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "«LOS FLAMENCORROS» ANTONIO RAMIREZ . MARI LA SEVILLANA . NITO . CHUS TOBALO",
+      "start": "2026-12-04T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/los-flamencorros-antonio-ramirez-mari-la-sevillana-nito-chus-tobalo/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/4-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "diobar-dance-with-the-greeks-party-2026-12-04",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -311,6 +377,28 @@
       "source": "html-text-pattern"
     },
     {
+      "id": "23robadors-mosaico-collective-w-matias-munoz-parietti-juan-carlos-buchan-joao-vieira-2026-12-04",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "MOSAICO COLLECTIVE w/ MATIAS MUÑOZ PARIETTI . JUAN CARLOS BUCHAN . JOAO VIEIRA",
+      "start": "2026-12-04T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/mosaico-collective-w-matias-munoz-parietti-juan-carlos-buchan-joao-vieira-2/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/4-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "la-nau-keep-hush-x-overtone-x-azadi-sound-2026-12-05",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "KEEP HUSH X OVERTONE X AZADI SOUND",
+      "start": "2026-12-05T00:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/keep-hush-x-overtone-x-azadi-sound-05-12-2026/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/KeepKush-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
       "id": "la-vol-catarro-fest-roko-banana-daina-alavez-2026-12-05",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -320,6 +408,17 @@
       "image": null,
       "price": "12/15€",
       "source": "html-selectors"
+    },
+    {
+      "id": "23robadors-sarsale-ramon-tato-violeta-barrio-albert-pons-oscar-puig-2026-12-05",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "«SARSALÉ» RAMON TATO . VIOLETA BARRIO . ALBERT PONS . OSCAR PUIG",
+      "start": "2026-12-05T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/sarsale-ramon-tato-violeta-barrio-albert-pons-oscar-puig-24/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/5-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "diobar-rachel-arieff-s-anti-karaoke-december-at-diobar-2026-12-05",
@@ -355,6 +454,39 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-nabila-guisado-ruth-quesada-azahara-cantero-adrian-pueyo-2026-12-06",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "NABILA GUISADO . RUTH QUESADA . AZAHARA CANTERO . ADRIAN PUEYO",
+      "start": "2026-12-06T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/nabila-guisado-ruth-quesada-azahara-cantero-adrian-pueyo/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/6-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-edgar-rodero-nito-javier-moreno-alvaro-lopez-2026-12-07",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "EDGAR RODERO . NITO . JAVIER MORENO . ALVARO LOPEZ",
+      "start": "2026-12-07T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/edgar-rodero-nito-javier-moreno-alvaro-lopez/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/7-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-mario-morla-quintet-w-giovanni-yanez-maria-quiroga-javier-baillo-guillermo-alonso-2026-12-07",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "MARIO MORLA QUINTET w/ GIOVANNI YÁÑEZ . MARÍA QUIROGA . JAVIER BAILLO . GUILLERMO ALONSO",
+      "start": "2026-12-07T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/mario-morla-quintet-w-giovanni-yanez-maria-quiroga-javier-baillo-guillermo-alonso/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/7-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "marula-cafe-j-glytta-2026-12-08",
       "venue": "Marula Café",
       "venueUrl": "https://marulacafe.com",
@@ -364,6 +496,17 @@
       "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
       "price": "9€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "23robadors-david-sanchez-violeta-barrio-alberto-farragi-alvaro-lopez-2026-12-08",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "DAVID SANCHEZ . VIOLETA BARRIO . ALBERTO FARRAGI . ALVARO LOPEZ",
+      "start": "2026-12-08T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/david-sanchez-violeta-barrio-alberto-farragi-alvaro-lopez/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/8-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "la-nau-chico-chico-2026-12-08",
@@ -377,6 +520,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-denys-hordovskyi-quintet-w-jordi-sanchez-heorhii-mykhailenko-sergi-abaijon-adrien-grenier-2026-12-08",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "DENYS HORDOVSKYI QUINTET w/ JORDI SÁNCHEZ . HEORHII MYKHAILENKO . SERGI ABAIJÓN . ADRIEN GRENIER",
+      "start": "2026-12-08T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/denys-hordovskyi-quintet-w-jordi-sanchez-heorhii-mykhailenko-sergi-abaijon-adrien-grenier/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/8-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "la-vol-aqet-suc-ulls-secs-2026-12-09",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -386,6 +540,28 @@
       "image": null,
       "price": "10/12€",
       "source": "html-selectors"
+    },
+    {
+      "id": "23robadors-around-the-space-band-2026-12-09",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "AROUND THE SPACE BAND",
+      "start": "2026-12-09T21:00:00.000Z",
+      "url": "https://23robadors.com/calendari/around-the-space-band-4/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/10/LA-JAM.jpg",
+      "price": "5€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-esperanza-cortes-oscar-soriano-antonio-torres-chus-tobalo-2026-12-10",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "ESPERANZA CORTES . OSCAR SORIANO . ANTONIO TORRES . CHUS TOBALO",
+      "start": "2026-12-10T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/esperanza-cortes-oscar-soriano-antonio-torres-chus-tobalo/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/10-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "diobar-doble-o-nada-boletaire-vultures-2026-12-10",
@@ -432,6 +608,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-guillermo-calliero-quartet-w-federico-mazzanti-martin-laportilla-nicolas-correa-2026-12-10",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "GUILLERMO CALLIERO QUARTET w/ FEDERICO MAZZANTI . MARTÍN LAPORTILLA . NICOLAS CORREA",
+      "start": "2026-12-10T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/guillermo-calliero-quartet-w-federico-mazzanti-martin-laportilla-nicolas-correa/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/10-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "la-deskomunal-ultima-volta-labulla-2026-12-11",
       "venue": "La Deskomunal",
       "venueUrl": "https://ladeskomunal.coop",
@@ -452,6 +639,17 @@
       "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/8306d2694d43e628865fa7121831c8e8a4d54ad1/event_gallery_Presentaci%C3%B3n_del_%C3%A1lbum_Lucidreams.png?v=1794998089",
       "price": "7.23€",
       "source": "jsonld"
+    },
+    {
+      "id": "23robadors-lidia-mora-conchi-jimenez-pol-jimenez-toni-abellan-2026-12-11",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "LIDIA MORA . CONCHI JIMENEZ . POL JIMENEZ . TONI ABELLAN",
+      "start": "2026-12-11T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/lidia-mora-conchi-jimenez-pol-jimenez-toni-abellan/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/11-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "l-heliogabal-malanima-2026-12-11",
@@ -485,6 +683,17 @@
       "image": "https://lanaubarcelona.es/wp-content/uploads/Esposito_web-260x260.jpg",
       "price": null,
       "source": "html-selectors"
+    },
+    {
+      "id": "23robadors-paul-motian-songbook-w-edu-pons-joan-torne-ernest-pipo-hector-tejedo-2026-12-11",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "PAUL MOTIAN SONGBOOK w/ EDU PONS . JOAN TORNÉ . ERNEST PIPÓ . HECTOR TEJEDO",
+      "start": "2026-12-11T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/paul-motian-songbook-w-edu-pons-joan-torne-ernest-pipo-hector-tejedo-2/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/11-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "la-nau-brothers-till-we-die-we-exist-even-dead-your-knife-my-back-aimless-2026-12-12",
@@ -762,6 +971,17 @@
       "source": "html-text-pattern"
     },
     {
+      "id": "la-vol-valius-karaoke-de-nadal-2026-12-25",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Vàlius: karaoke de nadal",
+      "start": "2026-12-25T20:30:00.000Z",
+      "url": "https://salavol.com/agenda/valius-karaoke-de-nadal-2026",
+      "image": null,
+      "price": "15€",
+      "source": "html-selectors"
+    },
+    {
       "id": "diobar-la-parranda-venezuela-2026-12-26",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -891,6 +1111,17 @@
       "url": "https://lanaubarcelona.es/ca/agenda/cala-vento-21-01-2027/",
       "image": "https://lanaubarcelona.es/wp-content/uploads/CalaVento-260x260.jpg",
       "price": null,
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-vol-festival-empremtes-naia-2027-01-21",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Festival Empremtes: Naia",
+      "start": "2027-01-21T20:30:00.000Z",
+      "url": "https://salavol.com/agenda/festival-empremtes-naia",
+      "image": null,
+      "price": "13.20/16€",
       "source": "html-selectors"
     },
     {
