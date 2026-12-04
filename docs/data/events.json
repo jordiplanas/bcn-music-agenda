@@ -1,73 +1,18 @@
 {
-  "generatedAt": "2026-12-03T04:42:53.495Z",
+  "generatedAt": "2026-12-04T05:47:39.662Z",
   "counts": {
-    "robadors": 39,
-    "deskomunal": 3,
+    "robadors": 32,
+    "deskomunal": 4,
     "diobar": 13,
     "marula": 3,
-    "lanau": 57,
+    "lanau": 63,
     "heliogabal": 40,
-    "vol": 205
+    "vol": 206
   },
   "errors": {
     "cat": "http://www.tradicionarius.cat/ca/programacio -> HTTP 404"
   },
   "events": [
-    {
-      "id": "la-vol-montflorit-fulfilleds-2026-12-03",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Montflorit + Fulfilleds",
-      "start": "2026-12-03T19:45:00.000Z",
-      "url": "https://salavol.com/agenda/montflorit-fulfilleds",
-      "image": null,
-      "price": "8/11€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-laura-mateo-ariadna-pajaro-karlos-nao-javier-de-la-rosa-2026-12-03",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "LAURA MATEO . ARIADNA PAJARO . KARLOS NAO . JAVIER DE LA ROSA,  ,",
-      "start": "2026-12-03T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/laura-mateo-ariadna-pajaro-karlos-nao-javier-de-la-rosa/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/3-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "diobar-doble-o-nada-run-dogs-invitados-2026-12-03",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Doble o Nada:::: Run Dogs + Invitados",
-      "start": "2026-12-03T20:00:00.000Z",
-      "url": "https://diobarbcn.com/event/run-dogs-invitados/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/4ed9d47b5f7080dd4888ba2a152de950bae3a43c/event_gallery_Cartel_punk_RUN_DOGS_en_azul_y_negro.png?v=1794914211",
-      "price": "8.26€",
-      "source": "jsonld"
-    },
-    {
-      "id": "l-heliogabal-markos-garcia-platz-2026-12-03",
-      "venue": "L'Heliogàbal",
-      "venueUrl": "https://www.heliogabal.com",
-      "title": "Markos Garcia Platz",
-      "start": "2026-12-03T20:30:00.000Z",
-      "url": "https://www.heliogabal.com/markos-garcia-platz/",
-      "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/Markos-Garcia-1-scaled.jpg",
-      "price": "8€",
-      "source": "html-text-pattern"
-    },
-    {
-      "id": "23robadors-michael-vitali-group-w-miguel-villar-danilo-tarso-manel-fortia-2026-12-03",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "MICHAEL VITALI GROUP w/ MIGUEL VILLAR . DANILO TARSO . MANEL FORTIA",
-      "start": "2026-12-03T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/michael-vitali-group-w-miguel-villar-danilo-tarso-manel-fortia/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/3-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
     {
       "id": "la-nau-gran-gaitazo-2026-2026-12-04",
       "venue": "La Nau",
@@ -108,7 +53,7 @@
       "title": "Dance With The Greeks Party",
       "start": "2026-12-04T20:00:00.000Z",
       "url": "https://diobarbcn.com/event/dance-with-the-greeks-party/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/520123ec635b19fb3401971e591b857a47fef97b/event_gallery_Cream_Minimalist_Page_Border.png?v=1792841697",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/520123ec635b19fb3401971e591b857a47fef97b/event_gallery_Cream_Minimalist_Page_Border.png?v=1796327744",
       "price": "12.38€",
       "source": "jsonld"
     },
@@ -454,6 +399,17 @@
       "source": "tribe-events-api"
     },
     {
+      "id": "diobar-la-sabrosura-nina-mai-2026-12-11",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "La Sabrosura! Niña Mai",
+      "start": "2026-12-11T22:30:00.000Z",
+      "url": "https://diobarbcn.com/event/la-sabrosura-nina-mai/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/ecd4d506931b5da57970968534d43aaeb5f3f035/event_gallery_WhatsApp_Image_2026-12-03_at_12.39.35.jpeg?v=1796315815",
+      "price": "5.17€",
+      "source": "jsonld"
+    },
+    {
       "id": "la-deskomunal-ultima-volta-arana-club-2026-12-12",
       "venue": "La Deskomunal",
       "venueUrl": "https://ladeskomunal.coop",
@@ -476,10 +432,10 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-vol-all-dayer-aloud-2026-lo-mueso-doblecapa-salvaguarda-losado-banda-sorpresa-2026-12-12",
+      "id": "la-vol-all-dayer-aloud-oemb-lo-mueso-doblecapa-capitan-bazofia-salvaguarda-losado-banda-sorpresa-2026-12-12",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
-      "title": "All Dayer Aloud 2026: (lo:muêso) + Doblecapa + Salvaguarda + Losado + Banda sorpresa",
+      "title": "All Dayer Aloud & OEMB: (lo:muêso) + Doblecapa + Capitán Bazofia + Salvaguarda + Losado + Banda Sorpresa.",
       "start": "2026-12-12T16:00:00.000Z",
       "url": "https://salavol.com/agenda/all-dayer-aloud-2026",
       "image": null,
@@ -751,13 +707,24 @@
       "source": "tribe-events-api"
     },
     {
+      "id": "la-deskomunal-ultima-volta-dj-grosz-2026-12-18",
+      "venue": "La Deskomunal",
+      "venueUrl": "https://ladeskomunal.coop",
+      "title": "ÚLTIMA VOLTA: DJ GROSZ",
+      "start": "2026-12-18T00:00:00.000Z",
+      "url": "https://ladeskomunal.coop/agenda/ultima-volta-dj-grosz/",
+      "image": "https://ladeskomunal.coop/wp-content/uploads/2026/10/12-18-S-Grosz-scaled.png",
+      "price": null,
+      "source": "jsonld"
+    },
+    {
       "id": "la-nau-guiding-stars-sessions-2026-12-18",
       "venue": "La Nau",
       "venueUrl": "https://lanaubarcelona.es",
       "title": "GUIDING STARS SESSIONS",
       "start": "2026-12-18T00:00:00.000Z",
       "url": "https://lanaubarcelona.es/ca/agenda/guiding-stars-sessions-18-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Guiding-260x260.jpg",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/Guiding-1-260x260.jpg",
       "price": null,
       "source": "html-selectors"
     },
@@ -817,6 +784,17 @@
       "source": "jsonld"
     },
     {
+      "id": "diobar-no-plan-b-halldor-mar-the-basement-tapes-235-2026-12-19",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "No Plan B + Halldor Mar::: «The Basement Tapes #235»",
+      "start": "2026-12-19T18:30:00.000Z",
+      "url": "https://diobarbcn.com/event/no-plan-b-halldor-mar-the-basement-tapes-235/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/8cbf212956eecef3cc3f1211fadde8272ca29236/event_gallery_No_Plan_B_Diobar_Halldor_Mar_Gran.png_page-0001.jpg?v=1796312937",
+      "price": "8.26€",
+      "source": "jsonld"
+    },
+    {
       "id": "la-vol-bloody-fest-serapis-project-whitedemon-strayed-from-will-2026-12-19",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -837,17 +815,6 @@
       "image": "https://23robadors.com/wp-content/uploads/2026/11/19-FLAM.jpg",
       "price": "10€",
       "source": "tribe-events-api"
-    },
-    {
-      "id": "diobar-no-plan-b-halldor-mar-the-basement-tapes-235-2026-12-19",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "No Plan B + Halldor Mar::: «The Basement Tapes #235»",
-      "start": "2026-12-19T20:00:00.000Z",
-      "url": "https://diobarbcn.com/event/no-plan-b-halldor-mar-the-basement-tapes-235/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/3509f20fcac85e635af698ddcb2a59b1517e699b/event_gallery_No_Plan_B_Diobar_Halldor_Mar_Gran.png_page-0001.jpg?v=1795627459",
-      "price": "8.26€",
-      "source": "jsonld"
     },
     {
       "id": "la-nau-la-yumiband-2026-12-19",
@@ -1015,6 +982,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "la-nau-potito-2027-01-09",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "POTITO",
+      "start": "2027-01-09T21:30:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/potito-09-01-2027/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/Potito-web-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
       "id": "la-vol-camaleonica-2027-01-14",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1023,6 +1001,28 @@
       "url": "https://salavol.com/agenda/camaleonica-2",
       "image": null,
       "price": "12/14€",
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-nau-the-open-doors-2027-01-14",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "THE OPEN DOORS",
+      "start": "2027-01-14T21:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/the-open-doors-14-01-2027/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/TheDoors-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-nau-astray-valley-2027-01-15",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "ASTRAY VALLEY",
+      "start": "2027-01-15T00:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/astray-valley-15-01-2027/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/astray-260x260.jpg",
+      "price": null,
       "source": "html-selectors"
     },
     {
@@ -1213,6 +1213,28 @@
       "source": "html-selectors"
     },
     {
+      "id": "la-vol-palomo-palomo-jade-4-2027-02-11",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Palomo Palomo + Jade 4",
+      "start": "2027-02-11T19:45:00.000Z",
+      "url": "https://salavol.com/agenda/palomo-palomo-jade-4",
+      "image": null,
+      "price": "12/15€",
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-nau-maria-del-tango-2027-02-11",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "MARÍA DEL TANGO",
+      "start": "2027-02-11T21:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/maria-del-tango-11-02-2027/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/MariaDelTango-255x260.jpeg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
       "id": "la-nau-sienna-2027-02-12",
       "venue": "La Nau",
       "venueUrl": "https://lanaubarcelona.es",
@@ -1220,6 +1242,17 @@
       "start": "2027-02-12T20:30:00.000Z",
       "url": "https://lanaubarcelona.es/ca/agenda/sienna-12-02-2027-2/",
       "image": "https://lanaubarcelona.es/wp-content/uploads/CH27_Sienna_web-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-nau-ismael-gonzalez-2027-02-13",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "ISMAEL GONZÁLEZ",
+      "start": "2027-02-13T00:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/ismael-gonzalez-13-02-2027/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/event_m_miniatura_entradas_2027-255x260.jpg",
       "price": null,
       "source": "html-selectors"
     },
@@ -1246,6 +1279,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "la-nau-oeisis-2027-02-16",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "OEISIS",
+      "start": "2027-02-16T20:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/oeisis-16-02-2027/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/BARCELONA_-_OEISIS_-_FEED-260x260.jpg",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
       "id": "la-vol-bagdad-senores-mayores-2027-02-18",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1254,6 +1298,17 @@
       "url": "https://salavol.com/agenda/bagdad-senores-mayores",
       "image": null,
       "price": "8/10€",
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-nau-rumbos-mad-billies-2027-02-18",
+      "venue": "La Nau",
+      "venueUrl": "https://lanaubarcelona.es",
+      "title": "RUMBOS + MAD BILLIES",
+      "start": "2027-02-18T21:00:00.000Z",
+      "url": "https://lanaubarcelona.es/ca/agenda/rumbos-mad-billies-18-02-2027/",
+      "image": "https://lanaubarcelona.es/wp-content/uploads/Rumbos-260x260.jpg",
+      "price": null,
       "source": "html-selectors"
     },
     {
