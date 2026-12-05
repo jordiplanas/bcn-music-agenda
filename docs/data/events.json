@@ -1,95 +1,18 @@
 {
-  "generatedAt": "2026-12-04T05:47:39.662Z",
+  "generatedAt": "2026-12-05T14:05:13.767Z",
   "counts": {
-    "robadors": 32,
+    "robadors": 37,
     "deskomunal": 4,
-    "diobar": 13,
+    "diobar": 12,
     "marula": 3,
-    "lanau": 63,
     "heliogabal": 40,
     "vol": 206
   },
   "errors": {
+    "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403",
     "cat": "http://www.tradicionarius.cat/ca/programacio -> HTTP 404"
   },
   "events": [
-    {
-      "id": "la-nau-gran-gaitazo-2026-2026-12-04",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "GRAN GAITAZO 2026",
-      "start": "2026-12-04T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/gran-gaitazo-2026-04-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Gran-Gaitazo-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-vol-capros-piti-y-me-voy-2026-12-04",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Capros + Piti y me voy",
-      "start": "2026-12-04T19:45:00.000Z",
-      "url": "https://salavol.com/agenda/capros",
-      "image": null,
-      "price": "12/15€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-los-flamencorros-antonio-ramirez-mari-la-sevillana-nito-chus-tobalo-2026-12-04",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "«LOS FLAMENCORROS» ANTONIO RAMIREZ . MARI LA SEVILLANA . NITO . CHUS TOBALO",
-      "start": "2026-12-04T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/los-flamencorros-antonio-ramirez-mari-la-sevillana-nito-chus-tobalo/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/4-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "diobar-dance-with-the-greeks-party-2026-12-04",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Dance With The Greeks Party",
-      "start": "2026-12-04T20:00:00.000Z",
-      "url": "https://diobarbcn.com/event/dance-with-the-greeks-party/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/520123ec635b19fb3401971e591b857a47fef97b/event_gallery_Cream_Minimalist_Page_Border.png?v=1796327744",
-      "price": "12.38€",
-      "source": "jsonld"
-    },
-    {
-      "id": "l-heliogabal-ikarus-valiente-bosque-2026-12-04",
-      "venue": "L'Heliogàbal",
-      "venueUrl": "https://www.heliogabal.com",
-      "title": "Ikarûs Valiente Bosque",
-      "start": "2026-12-04T20:30:00.000Z",
-      "url": "https://www.heliogabal.com/ikarus-i-valiente-bosque/",
-      "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/v1_rojoV-IKARUS-scaled.jpg",
-      "price": "8€",
-      "source": "html-text-pattern"
-    },
-    {
-      "id": "23robadors-mosaico-collective-w-matias-munoz-parietti-juan-carlos-buchan-joao-vieira-2026-12-04",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "MOSAICO COLLECTIVE w/ MATIAS MUÑOZ PARIETTI . JUAN CARLOS BUCHAN . JOAO VIEIRA",
-      "start": "2026-12-04T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/mosaico-collective-w-matias-munoz-parietti-juan-carlos-buchan-joao-vieira-2/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/4-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "la-nau-keep-hush-x-overtone-x-azadi-sound-2026-12-05",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "KEEP HUSH X OVERTONE X AZADI SOUND",
-      "start": "2026-12-05T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/keep-hush-x-overtone-x-azadi-sound-05-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/KeepKush-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
     {
       "id": "la-vol-catarro-fest-roko-banana-daina-alavez-2026-12-05",
       "venue": "La Vol",
@@ -119,7 +42,7 @@
       "title": "Rachel Arieff's Anti-Karaoke December at Diobar",
       "start": "2026-12-05T20:00:00.000Z",
       "url": "https://diobarbcn.com/event/anti-karaoke-december-at-diobar/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/23cc7bf75f72f97821fd084ea077eb942e62b125/event_gallery_AK_DIOBAR_December_QR_2026_.png?v=1791824172",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/23cc7bf75f72f97821fd084ea077eb942e62b125/event_gallery_AK_DIOBAR_December_QR_2026_.png?v=1796405717",
       "price": "15.78€",
       "source": "jsonld"
     },
@@ -144,17 +67,6 @@
       "image": "http://diobarbcn.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-14.04.25.jpeg",
       "price": null,
       "source": "jsonld"
-    },
-    {
-      "id": "la-nau-edidetelao-2026-12-06",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "EDIDETELAO",
-      "start": "2026-12-06T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/edidetelao-06-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/edidetelao2-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
     },
     {
       "id": "23robadors-nabila-guisado-ruth-quesada-azahara-cantero-adrian-pueyo-2026-12-06",
@@ -210,17 +122,6 @@
       "image": "https://23robadors.com/wp-content/uploads/2026/11/8-FLAM.jpg",
       "price": "10€",
       "source": "tribe-events-api"
-    },
-    {
-      "id": "la-nau-chico-chico-2026-12-08",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "CHICO CHICO",
-      "start": "2026-12-08T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/chico-chico-08-12-2026-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Chico-Chico-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
     },
     {
       "id": "23robadors-denys-hordovskyi-quintet-w-jordi-sanchez-heorhii-mykhailenko-sergi-abaijon-adrien-grenier-2026-12-08",
@@ -289,17 +190,6 @@
       "source": "jsonld"
     },
     {
-      "id": "la-nau-mamas-gun-uk-2026-12-10",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "MAMAS GUN (UK)",
-      "start": "2026-12-10T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/mamas-gun-uk-10-12-2026-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/MAMAS-GUN-web-1-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "l-heliogabal-jaimitoguitarra-2026-12-10",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -339,7 +229,7 @@
       "title": "New Album!! Phil Van Dam & The Modern Preachers ::: «The Basement Tapes #233»",
       "start": "2026-12-11T19:30:00.000Z",
       "url": "https://diobarbcn.com/event/phil-van-dam-lucidreams/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/8306d2694d43e628865fa7121831c8e8a4d54ad1/event_gallery_Presentaci%C3%B3n_del_%C3%A1lbum_Lucidreams.png?v=1795896156",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/8306d2694d43e628865fa7121831c8e8a4d54ad1/event_gallery_Presentaci%C3%B3n_del_%C3%A1lbum_Lucidreams.png?v=1796478422",
       "price": "7.23€",
       "source": "jsonld"
     },
@@ -377,17 +267,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-dj-gruff-tony-esposito-live-2026-12-11",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "Dj GRUFF & TONY ESPOSITO LIVE",
-      "start": "2026-12-11T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/dj-gruff-tony-esposito-live-11-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Esposito_web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "23robadors-paul-motian-songbook-w-edu-pons-joan-torne-ernest-pipo-hector-tejedo-2026-12-11",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
@@ -419,17 +298,6 @@
       "image": "https://ladeskomunal.coop/wp-content/uploads/2026/10/12-12-aranya-scaled.png",
       "price": null,
       "source": "jsonld"
-    },
-    {
-      "id": "la-nau-brothers-till-we-die-we-exist-even-dead-your-knife-my-back-far-from-oniria-2026-12-12",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "Brothers Till We Die + We Exist Even Dead + Your Knife My Back + Far From Oniria",
-      "start": "2026-12-12T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/brothers-till-we-die-we-exist-even-dead-your-knife-my-back-far-from-oniria-12-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/cartel-nuevo-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
     },
     {
       "id": "la-vol-all-dayer-aloud-oemb-lo-mueso-doblecapa-capitan-bazofia-salvaguarda-losado-banda-sorpresa-2026-12-12",
@@ -476,28 +344,6 @@
       "source": "jsonld"
     },
     {
-      "id": "la-nau-tumbakin-en-concierto-2026-12-13",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "TUMBAKIN EN CONCIERTO",
-      "start": "2026-12-13T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/tumbakin-13-12-2026-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Tumbakin-web-1-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-embalae-2026-12-13",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "EMBALAÊ",
-      "start": "2026-12-13T12:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/embalae-13-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/event_m_WhatsApp_Image_2026-11-21_at_11.37.07-2-255x260.jpeg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "diobar-alta-jam-zapada-show-de-rock-argentino-2026-12-13",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -540,17 +386,6 @@
       "image": "https://23robadors.com/wp-content/uploads/2026/11/14-FLAM-1.jpg",
       "price": "10€",
       "source": "tribe-events-api"
-    },
-    {
-      "id": "la-nau-moses-yoofee-trio-2026-12-14",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "MOSES YOOFEE TRIO",
-      "start": "2026-12-14T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/moses-yoofee-trio-14-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/PNT26_Moses-web-2-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
     },
     {
       "id": "23robadors-ravel-marques-quartet-w-sergei-maltsev-vincenzo-pellegrino-juan-pablo-egusquiza-2026-12-14",
@@ -630,17 +465,6 @@
       "source": "tribe-events-api"
     },
     {
-      "id": "la-nau-kalben-2026-12-16",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "KALBEN",
-      "start": "2026-12-16T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/kalben-16-12-2026-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/KalbenWEB-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "diobar-mentes-emergentes-presenta-terzer-mundo-ravales-macumba-ultramort-2026-12-17",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -685,17 +509,6 @@
       "source": "html-text-pattern"
     },
     {
-      "id": "la-nau-omar-souleyman-2026-12-17",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "OMAR SOULEYMAN",
-      "start": "2026-12-17T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/omar-souleyman-17-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/OMAR-SOULEYMAN-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "23robadors-sergi-felipe-trio-w-masa-kamaguchi-david-xirgu-2026-12-17",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
@@ -716,17 +529,6 @@
       "image": "https://ladeskomunal.coop/wp-content/uploads/2026/10/12-18-S-Grosz-scaled.png",
       "price": null,
       "source": "jsonld"
-    },
-    {
-      "id": "la-nau-guiding-stars-sessions-2026-12-18",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "GUIDING STARS SESSIONS",
-      "start": "2026-12-18T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/guiding-stars-sessions-18-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Guiding-1-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
     },
     {
       "id": "23robadors-irene-ribas-nito-violeta-barrio-jose-maria-ponce-2026-12-18",
@@ -817,17 +619,6 @@
       "source": "tribe-events-api"
     },
     {
-      "id": "la-nau-la-yumiband-2026-12-19",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "LA YUMIBAND",
-      "start": "2026-12-19T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/la-yumiband-19-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/YUMITUS-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "diobar-trio-feta-orquesta-en-diobar-2026-12-19",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -837,39 +628,6 @@
       "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/36c744112941c043eab2095895a50331addc1f99/event_gallery_Cartel_Grunge_de_Tr%C3%ADo_Feta_en_Diobar.png?v=1794921845",
       "price": "12.38€",
       "source": "jsonld"
-    },
-    {
-      "id": "la-nau-rock-en-familia-descubriendo-a-extremoduro-2026-12-20",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "ROCK EN FAMILIA. Descubriendo a EXTREMODURO",
-      "start": "2026-12-20T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/rock-en-familia-descubriendo-a-extremoduro-20-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/RockEnFamilia-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-gatzara-meets-kilimanjaro-hifi-2026-12-20",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "GATZARA MEETS KILIMANJARO HIFI",
-      "start": "2026-12-20T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/gatzara-meets-kilimanjaro-hifi-20-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Gatzara-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-tandem-celebra-5-anys-2026-12-21",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "Tàndem celebra 5 anys!",
-      "start": "2026-12-21T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/tandem-celebra-5-anys-21-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/event_m_8c0c5124-f174-4e64-9fba-6e1436a38b78-255x260.png",
-      "price": null,
-      "source": "html-selectors"
     },
     {
       "id": "la-vol-ubaldo-llucia-pla-2026-12-23",
@@ -927,17 +685,6 @@
       "source": "html-text-pattern"
     },
     {
-      "id": "la-nau-lemmyssyou-26-2026-12-28",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "LEMMYSSYOU'26",
-      "start": "2026-12-28T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/lemmyssyou26-28-12-2026/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Cartel_A3_lemmyssyou_26-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "l-heliogabal-el-cap-d-8217-any-a-l-8217-helio-amb-dj-cobo-2026-12-31",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -960,17 +707,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-ezezez-2027-01-08",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "EZEZEZ",
-      "start": "2027-01-08T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/ezezez-08-01-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/EZZE-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "la-vol-tronkas-ramona-flores-2027-01-09",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -982,17 +718,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-potito-2027-01-09",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "POTITO",
-      "start": "2027-01-09T21:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/potito-09-01-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Potito-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "la-vol-camaleonica-2027-01-14",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1001,28 +726,6 @@
       "url": "https://salavol.com/agenda/camaleonica-2",
       "image": null,
       "price": "12/14€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-the-open-doors-2027-01-14",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "THE OPEN DOORS",
-      "start": "2027-01-14T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/the-open-doors-14-01-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/TheDoors-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-astray-valley-2027-01-15",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "ASTRAY VALLEY",
-      "start": "2027-01-15T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/astray-valley-15-01-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/astray-260x260.jpg",
-      "price": null,
       "source": "html-selectors"
     },
     {
@@ -1048,50 +751,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-axolotes-mexicanos-2027-01-16",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "AXOLOTES MEXICANOS",
-      "start": "2027-01-16T21:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/axolotes-mexicanos-16-01-2027-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/AXOLOTES-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-cala-vento-2027-01-19",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "CALA VENTO",
-      "start": "2027-01-19T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/cala-vento-19-01-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/CalaVento-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-cala-vento-2027-01-20",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "CALA VENTO",
-      "start": "2027-01-20T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/cala-vento-20-01-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/CalaVento-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-cala-vento-sold-out-2027-01-21",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "CALA VENTO **SOLD OUT**",
-      "start": "2027-01-21T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/cala-vento-21-01-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/CalaVento-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "la-vol-festival-empremtes-naia-2027-01-21",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1100,17 +759,6 @@
       "url": "https://salavol.com/agenda/festival-empremtes-naia",
       "image": null,
       "price": "13.20/16€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-cala-vento-sold-out-2027-01-22",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "CALA VENTO **SOLD OUT**",
-      "start": "2027-01-22T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/cala-vento-22-01-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/CalaVento-260x260.jpg",
-      "price": null,
       "source": "html-selectors"
     },
     {
@@ -1125,39 +773,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-pavvla-2027-01-23",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "PAVVLA",
-      "start": "2027-01-23T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/pavvla-23-01-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Pavvla_Web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-minibus-intergalactic-2027-01-28",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "MINIBÚS INTERGALÀCTIC",
-      "start": "2027-01-28T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/minibus-intergalactic-28-01-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/MINIBUS-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-tributo-a-radio-futura-el-ultimo-de-la-fila-y-heroes-del-silencio-por-mescalina-2027-01-29",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "Tributo a Radio Futura, El Último De La Fila y Héroes Del Silencio por MESCALINA",
-      "start": "2027-01-29T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/mescalina-tributo-a-radio-futura-el-ultimo-de-la-fila-y-heroes-del-silencio-29-01-2027-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Portada-80sEnEspanol-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "la-vol-chavalada-sound-presenta-grumpys-2027-01-29",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1166,28 +781,6 @@
       "url": "https://salavol.com/agenda/grumpys",
       "image": null,
       "price": "12€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-tributo-a-radio-futura-el-ultimo-de-la-fila-y-heroes-del-silencio-por-mescalina-2027-01-30",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "Tributo a Radio Futura, El Último De La Fila y Héroes Del Silencio por MESCALINA",
-      "start": "2027-01-30T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/mescalina-tributo-a-radio-futura-el-ultimo-de-la-fila-y-heroes-del-silencio-30-01-2027-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Portada-80sEnEspanol-web-1-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-ana-lua-caiano-2027-02-05",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "ANA LUA CAIANO",
-      "start": "2027-02-05T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/ana-lua-caiano-05-02-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Ana_web-260x260.jpg",
-      "price": null,
       "source": "html-selectors"
     },
     {
@@ -1202,17 +795,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-jared-james-nichols-2027-02-10",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "JARED JAMES NICHOLS",
-      "start": "2027-02-10T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/jared-james-nichols-10-02-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Jared_James_Nichols_WEB-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "la-vol-palomo-palomo-jade-4-2027-02-11",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1221,39 +803,6 @@
       "url": "https://salavol.com/agenda/palomo-palomo-jade-4",
       "image": null,
       "price": "12/15€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-maria-del-tango-2027-02-11",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "MARÍA DEL TANGO",
-      "start": "2027-02-11T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/maria-del-tango-11-02-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/MariaDelTango-255x260.jpeg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-sienna-2027-02-12",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "SIENNA",
-      "start": "2027-02-12T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/sienna-12-02-2027-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/CH27_Sienna_web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-ismael-gonzalez-2027-02-13",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "ISMAEL GONZÁLEZ",
-      "start": "2027-02-13T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/ismael-gonzalez-13-02-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/event_m_miniatura_entradas_2027-255x260.jpg",
-      "price": null,
       "source": "html-selectors"
     },
     {
@@ -1268,28 +817,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-54-ultra-2027-02-15",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "54 ULTRA",
-      "start": "2027-02-15T19:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/54-ultra-21-10-2026-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/270215-54-ULTRA-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-oeisis-2027-02-16",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "OEISIS",
-      "start": "2027-02-16T20:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/oeisis-16-02-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/BARCELONA_-_OEISIS_-_FEED-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "la-vol-bagdad-senores-mayores-2027-02-18",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1298,94 +825,6 @@
       "url": "https://salavol.com/agenda/bagdad-senores-mayores",
       "image": null,
       "price": "8/10€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-rumbos-mad-billies-2027-02-18",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "RUMBOS + MAD BILLIES",
-      "start": "2027-02-18T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/rumbos-mad-billies-18-02-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Rumbos-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-hofe-2027-02-19",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "HOFE",
-      "start": "2027-02-19T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/hofe-19-02-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/BSERIES27_Hofe_web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-pinpilinpussies-patiment-2027-02-20",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "PINPILINPUSSIES + PATIMENT",
-      "start": "2027-02-20T21:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/pinpilinpussies-patiment-20-02-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Pinpilinpussies-web2-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-otem-2027-02-23",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "OTEM",
-      "start": "2027-02-23T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/otem-23-02-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Otem-260x260.jpeg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-jeff-buckley-by-slow-pilot-2027-02-24",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "JEFF BUCKLEY BY SLOW PILOT",
-      "start": "2027-02-24T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/jeff-buckley-by-slow-pilot-24-02-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Jeff-Buckley-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-oscar-jerome-2027-03-03",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "OSCAR JEROME",
-      "start": "2027-03-03T20:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/oscar-jerome-03-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Oscar-Jerome-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-reytons-2027-03-04",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "REYTONS",
-      "start": "2027-03-04T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/reytons-04-03-2027-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Reytons-web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-el-ultimo-vecino-2027-03-06",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "EL ÚLTIMO VECINO",
-      "start": "2027-03-06T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/el-ultimo-vecino-06-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/ElUltimoVecino_web-260x260.jpg",
-      "price": null,
       "source": "html-selectors"
     },
     {
@@ -1400,50 +839,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-admt-2027-03-07",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "ADMT",
-      "start": "2027-03-07T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/admt-07-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/ADMT_web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-butcher-brown-2027-03-08",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "BUTCHER BROWN",
-      "start": "2027-03-08T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/butcher-brown-08-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Butcher-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-this-is-lorelei-2027-03-10",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "THIS IS LORELEI",
-      "start": "2027-03-10T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/this-is-lorelei-10-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/ThisIsLorelei-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-de-acero-2027-03-12",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "DE ACERO",
-      "start": "2027-03-12T22:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/de-acero-12-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/DeAcero-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "la-vol-aie-presenta-janus-lester-2027-03-13",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1452,39 +847,6 @@
       "url": "https://salavol.com/agenda/aie-presenta-janus-lester",
       "image": null,
       "price": "14/17€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-de-acero-2027-03-13",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "DE ACERO",
-      "start": "2027-03-13T22:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/de-acero-13-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/DeAcero-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-link-do-zap-2027-03-14",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "LINK DO ZAP",
-      "start": "2027-03-14T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/link-do-zap-14-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/LINK-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-vargas-blues-band-2027-03-17",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "VARGAS BLUES BAND",
-      "start": "2027-03-17T21:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/vargas-blues-band-17-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Vargas-Blues-Bandweb-260x260.jpg",
-      "price": null,
       "source": "html-selectors"
     },
     {
@@ -1499,17 +861,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-hot-cold-presenta-east-meets-west-2027-03-20",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "HOT & COLD presenta EAST MEETS WEST",
-      "start": "2027-03-20T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/hot-cold-presenta-east-meets-west-20-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/EAST-MEETS-WEST_web-1-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "la-vol-chavalada-sound-presenta-nadie-patin-2027-03-20",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1518,28 +869,6 @@
       "url": "https://salavol.com/agenda/chavalada-sound-presenta-nadie-patin",
       "image": null,
       "price": "15€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-leo-maiello-2027-03-22",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "LEO MAIELLO",
-      "start": "2027-03-22T21:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/leo-maiello-22-03-2027-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/LeoMaiello-1-260x250.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-chico-qatoshi-2027-03-23",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "CHICO & QATOSHI",
-      "start": "2027-03-23T20:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/chico-qatoshi-23-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Chico_web-260x260.jpg",
-      "price": null,
       "source": "html-selectors"
     },
     {
@@ -1554,17 +883,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-hazlett-2027-03-24",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "HAZLETT",
-      "start": "2027-03-24T20:30:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/hazlett-24-03-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/HAZ27_BCN_web-1-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "la-vol-holywater-2027-04-02",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1573,28 +891,6 @@
       "url": "https://salavol.com/agenda/holywater",
       "image": null,
       "price": "15/18€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-tinho-vaamonde-2027-04-06",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "TINHO VAAMONDE",
-      "start": "2027-04-06T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/tinho-06-04-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Tinho_web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-carmen-lancho-2027-04-08",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "CARMEN LANCHO",
-      "start": "2027-04-08T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/carmen-lancho-08-04-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/CarmenLancho_web-260x260.jpg",
-      "price": null,
       "source": "html-selectors"
     },
     {
@@ -1609,17 +905,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "la-nau-tributo-a-mana-jarabe-de-palo-los-rodriguez-por-mescalina-2027-04-10",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "Tributo a Maná, Jarabe de Palo, Los Rodríguez por MESCALINA",
-      "start": "2027-04-10T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/mescalina-tributo-a-mana-jarabe-de-palo-los-rodriguez-10-04-2027-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/Portada-Raiz-Latina-WEB-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
       "id": "la-vol-chavalada-sound-presenta-ashleys-henshin-2027-04-10",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -1628,17 +913,6 @@
       "url": "https://salavol.com/agenda/chavalada-sound-presenta-ashleys-henshin",
       "image": null,
       "price": "12€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-beth-orton-2027-04-21",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "BETH ORTON",
-      "start": "2027-04-21T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/beth-orton-21-04-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/beth-orton-WEB-260x260.jpg",
-      "price": null,
       "source": "html-selectors"
     },
     {
@@ -1661,28 +935,6 @@
       "url": "https://salavol.com/agenda/pes-mort-enuig-gripau",
       "image": null,
       "price": "6/8€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-nick-lowe-los-straitjackets-2027-06-17",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "NICK LOWE & LOS STRAITJACKETS",
-      "start": "2027-06-17T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/nick-lowe-los-straitjackets-17-06-2027/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/NICK_LOWE_web-260x260.jpg",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-nau-belako-2027-10-30",
-      "venue": "La Nau",
-      "venueUrl": "https://lanaubarcelona.es",
-      "title": "BELAKO",
-      "start": "2027-10-30T00:00:00.000Z",
-      "url": "https://lanaubarcelona.es/ca/agenda/belako-30-10-2027-2/",
-      "image": "https://lanaubarcelona.es/wp-content/uploads/CARTEL-BARCELONA-800-260x260.jpg",
-      "price": null,
       "source": "html-selectors"
     }
   ]
