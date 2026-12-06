@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T14:05:13.767Z",
+  "generatedAt": "2026-12-06T14:15:41.148Z",
   "counts": {
-    "robadors": 37,
+    "robadors": 35,
     "deskomunal": 4,
-    "diobar": 12,
+    "diobar": 10,
     "marula": 3,
     "heliogabal": 40,
     "vol": 206
@@ -13,61 +13,6 @@
     "cat": "http://www.tradicionarius.cat/ca/programacio -> HTTP 404"
   },
   "events": [
-    {
-      "id": "la-vol-catarro-fest-roko-banana-daina-alavez-2026-12-05",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Catarro Fest: Roko Banana + Daina + Alavez",
-      "start": "2026-12-05T19:00:00.000Z",
-      "url": "https://salavol.com/agenda/catarro-fest-roko-banana-daina-alavez",
-      "image": null,
-      "price": "12/15€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-sarsale-ramon-tato-violeta-barrio-albert-pons-oscar-puig-2026-12-05",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "«SARSALÉ» RAMON TATO . VIOLETA BARRIO . ALBERT PONS . OSCAR PUIG",
-      "start": "2026-12-05T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/sarsale-ramon-tato-violeta-barrio-albert-pons-oscar-puig-24/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/5-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "diobar-rachel-arieff-s-anti-karaoke-december-at-diobar-2026-12-05",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Rachel Arieff's Anti-Karaoke December at Diobar",
-      "start": "2026-12-05T20:00:00.000Z",
-      "url": "https://diobarbcn.com/event/anti-karaoke-december-at-diobar/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/23cc7bf75f72f97821fd084ea077eb942e62b125/event_gallery_AK_DIOBAR_December_QR_2026_.png?v=1796405717",
-      "price": "15.78€",
-      "source": "jsonld"
-    },
-    {
-      "id": "l-heliogabal-negre-2026-12-05",
-      "venue": "L'Heliogàbal",
-      "venueUrl": "https://www.heliogabal.com",
-      "title": "Negre",
-      "start": "2026-12-05T20:30:00.000Z",
-      "url": "https://www.heliogabal.com/negre/",
-      "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/NEGRE-fabian-bover-arreza-1.jpg",
-      "price": "12€",
-      "source": "html-text-pattern"
-    },
-    {
-      "id": "diobar-dance-to-the-underground-2026-12-05",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Dance! To The Underground",
-      "start": "2026-12-05T23:30:00.000Z",
-      "url": "https://diobarbcn.com/event/dance-to-the-underground-36/",
-      "image": "http://diobarbcn.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-14.04.25.jpeg",
-      "price": null,
-      "source": "jsonld"
-    },
     {
       "id": "23robadors-nabila-guisado-ruth-quesada-azahara-cantero-adrian-pueyo-2026-12-06",
       "venue": "23Robadors",
@@ -157,6 +102,17 @@
       "source": "tribe-events-api"
     },
     {
+      "id": "diobar-doble-o-nada-boletaire-vultures-2026-12-10",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Doble o Nada :::: Boletaire + Vultures",
+      "start": "2026-12-10T19:00:00.000Z",
+      "url": "https://diobarbcn.com/event/boletaire-vultures/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/2088b254a0e7fc3d45af666d8539e4d1f0cb3df9/event_gallery_Poster_Web_LOW.png?v=1796561789",
+      "price": "7.23€",
+      "source": "jsonld"
+    },
+    {
       "id": "la-vol-oval-presenta-leather-head-data-neutra-2026-12-10",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -177,17 +133,6 @@
       "image": "https://23robadors.com/wp-content/uploads/2026/11/10-FLAM.jpg",
       "price": "10€",
       "source": "tribe-events-api"
-    },
-    {
-      "id": "diobar-doble-o-nada-boletaire-vultures-2026-12-10",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Doble o Nada :::: Boletaire + Vultures",
-      "start": "2026-12-10T20:00:00.000Z",
-      "url": "https://diobarbcn.com/event/boletaire-vultures/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/2088b254a0e7fc3d45af666d8539e4d1f0cb3df9/event_gallery_Poster_Web_LOW.png?v=1795606422",
-      "price": "7.23€",
-      "source": "jsonld"
     },
     {
       "id": "l-heliogabal-jaimitoguitarra-2026-12-10",
@@ -229,7 +174,7 @@
       "title": "New Album!! Phil Van Dam & The Modern Preachers ::: «The Basement Tapes #233»",
       "start": "2026-12-11T19:30:00.000Z",
       "url": "https://diobarbcn.com/event/phil-van-dam-lucidreams/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/8306d2694d43e628865fa7121831c8e8a4d54ad1/event_gallery_Presentaci%C3%B3n_del_%C3%A1lbum_Lucidreams.png?v=1796478422",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/8306d2694d43e628865fa7121831c8e8a4d54ad1/event_gallery_Presentaci%C3%B3n_del_%C3%A1lbum_Lucidreams.png?v=1796506167",
       "price": "7.23€",
       "source": "jsonld"
     },
