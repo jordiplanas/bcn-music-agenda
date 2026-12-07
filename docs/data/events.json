@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T14:15:41.148Z",
+  "generatedAt": "2026-12-07T16:45:45.209Z",
   "counts": {
-    "robadors": 35,
+    "robadors": 30,
     "deskomunal": 4,
     "diobar": 10,
-    "marula": 3,
+    "marula": 4,
     "heliogabal": 40,
     "vol": 206
   },
@@ -13,17 +13,6 @@
     "cat": "http://www.tradicionarius.cat/ca/programacio -> HTTP 404"
   },
   "events": [
-    {
-      "id": "23robadors-nabila-guisado-ruth-quesada-azahara-cantero-adrian-pueyo-2026-12-06",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "NABILA GUISADO . RUTH QUESADA . AZAHARA CANTERO . ADRIAN PUEYO",
-      "start": "2026-12-06T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/nabila-guisado-ruth-quesada-azahara-cantero-adrian-pueyo/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/6-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
     {
       "id": "23robadors-edgar-rodero-nito-javier-moreno-alvaro-lopez-2026-12-07",
       "venue": "23Robadors",
@@ -573,6 +562,17 @@
       "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/36c744112941c043eab2095895a50331addc1f99/event_gallery_Cartel_Grunge_de_Tr%C3%ADo_Feta_en_Diobar.png?v=1794921845",
       "price": "12.38€",
       "source": "jsonld"
+    },
+    {
+      "id": "marula-cafe-dj-issi-2026-12-21",
+      "venue": "Marula Café",
+      "venueUrl": "https://marulacafe.com",
+      "title": "Dj Issi",
+      "start": "2026-12-21T00:00:00.000Z",
+      "url": "https://marulacafe.com/evento/dj-issi/",
+      "image": "https://marulacafe.com/wp-content/uploads/2025/02/engin-akyurt-VFKxeErl3O0-unsplash.jpg",
+      "price": "9€",
+      "source": "html-text-pattern"
     },
     {
       "id": "la-vol-ubaldo-llucia-pla-2026-12-23",
