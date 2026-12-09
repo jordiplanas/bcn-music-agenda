@@ -1,40 +1,18 @@
 {
-  "generatedAt": "2026-12-08T16:21:45.560Z",
+  "generatedAt": "2026-12-09T18:44:57.868Z",
   "counts": {
-    "robadors": 45,
+    "robadors": 41,
     "deskomunal": 4,
-    "diobar": 10,
-    "marula": 5,
+    "diobar": 11,
+    "marula": 4,
     "heliogabal": 40,
-    "vol": 206
+    "vol": 207
   },
   "errors": {
     "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403",
     "cat": "http://www.tradicionarius.cat/ca/programacio -> HTTP 404"
   },
   "events": [
-    {
-      "id": "23robadors-david-sanchez-violeta-barrio-alberto-farragi-alvaro-lopez-2026-12-08",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "DAVID SANCHEZ . VIOLETA BARRIO . ALBERTO FARRAGI . ALVARO LOPEZ",
-      "start": "2026-12-08T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/david-sanchez-violeta-barrio-alberto-farragi-alvaro-lopez/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/8-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-denys-hordovskyi-quintet-w-jordi-sanchez-heorhii-mykhailenko-sergi-abaijon-adrien-grenier-2026-12-08",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "DENYS HORDOVSKYI QUINTET w/ JORDI SÁNCHEZ . HEORHII MYKHAILENKO . SERGI ABAIJÓN . ADRIEN GRENIER",
-      "start": "2026-12-08T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/denys-hordovskyi-quintet-w-jordi-sanchez-heorhii-mykhailenko-sergi-abaijon-adrien-grenier/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/8-JAZZ-1.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
     {
       "id": "la-vol-aqet-suc-ulls-secs-2026-12-09",
       "venue": "La Vol",
@@ -47,21 +25,10 @@
       "source": "html-selectors"
     },
     {
-      "id": "23robadors-projeccio-del-documental-23-robadors-amb-la-presencia-del-director-tempe-hernandez-2026-12-09",
+      "id": "23robadors-around-the-space-band-2026-12-09",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
-      "title": "PROJECCIÓ DEL DOCUMENTAL «23 ROBADORS» AMB LA PRESÈNCIA DEL DIRECTOR TEMPE HERNANDEZ",
-      "start": "2026-12-09T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/projeccio-del-documental-23-robadors-amb-la-presencia-del-director-tempe-hernandez/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/DOCUMENTAL.jpg",
-      "price": null,
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-around-the-space-band-w-lluna-dolcet-miguel-villar-tempe-hernandez-carlos-falanga-2026-12-09",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "AROUND THE SPACE BAND w/ LLUNA DOLCET . MIGUEL VILLAR . TEMPE HERNANDEZ . CARLOS FALANGA",
+      "title": "AROUND THE SPACE BAND",
       "start": "2026-12-09T21:00:00.000Z",
       "url": "https://23robadors.com/calendari/around-the-space-band-4/",
       "image": "https://23robadors.com/wp-content/uploads/2026/10/LA-JAM.jpg",
@@ -520,13 +487,13 @@
       "source": "html-selectors"
     },
     {
-      "id": "23robadors-magda-mane-nito-agustin-batista-albert-pons-antonio-villaverde-2026-12-19",
+      "id": "23robadors-magda-mane-nito-agustin-batista-albert-pons-2026-12-19",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
-      "title": "MAGDA MAÑE . NITO . AGUSTIN BATISTA . ALBERT PONS . ANTONIO VILLAVERDE",
+      "title": "MAGDA MAÑE . NITO . AGUSTIN BATISTA . ALBERT PONS",
       "start": "2026-12-19T20:00:00.000Z",
       "url": "https://23robadors.com/calendari/magda-mane-nito-agustin-batista-albert-pons/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/19-FLAM-1.jpg",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/19-FLAM.jpg",
       "price": "10€",
       "source": "tribe-events-api"
     },
@@ -542,17 +509,6 @@
       "source": "jsonld"
     },
     {
-      "id": "23robadors-pere-martinez-violeta-barrio-marc-lopez-alvaro-lopez-2026-12-20",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "PERE MARTINEZ . VIOLETA BARRIO . MARC LOPEZ . ALVARO LOPEZ",
-      "start": "2026-12-20T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/pere-martinez-violeta-barrio-marc-lopez-alvaro-lopez/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/20-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
       "id": "marula-cafe-dj-issi-2026-12-21",
       "venue": "Marula Café",
       "venueUrl": "https://marulacafe.com",
@@ -562,28 +518,6 @@
       "image": "https://marulacafe.com/wp-content/uploads/2025/02/engin-akyurt-VFKxeErl3O0-unsplash.jpg",
       "price": "9€",
       "source": "html-text-pattern"
-    },
-    {
-      "id": "23robadors-fran-carmona-noelia-lucas-nito-joel-dionisio-2026-12-21",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "FRAN CARMONA . NOELIA LUCAS . NITO . JOEL DIONISIO",
-      "start": "2026-12-21T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/fran-carmona-noelia-lucas-nito-joel-dionisio/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/21-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-sara-lilu-8217-s-vocal-jam-w-sara-lilu-alesander-pena-ot-granados-enric-fuster-2026-12-21",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "SARA LILU&#8217;S VOCAL JAM w/ SARA LILU . ALESANDER PEÑA . OT GRANADOS . ENRIC FUSTER",
-      "start": "2026-12-21T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/sara-lilus-vocal-jam-w-sara-lilu-alesander-pena-ot-granados-enric-fuster/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/21-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
     },
     {
       "id": "marula-cafe-j-glytta-2026-12-22",
@@ -597,28 +531,6 @@
       "source": "html-text-pattern"
     },
     {
-      "id": "23robadors-lidia-mora-conchi-jimenez-pol-jimenez-victor-rosell-2026-12-22",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "LIDIA MORA . CONCHI JIMENEZ . POL JIMENEZ . VICTOR ROSELL",
-      "start": "2026-12-22T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/lidia-mora-conchi-jimenez-pol-jimenez-victor-rosell/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/22-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-ferran-rico-group-w-alvaro-ocon-juanito-saus-dylan-chandler-biel-roca-vicente-lopez-artur-ponsa-2026-12-22",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "FERRAN RICO GROUP w/ ÁLVARO OCÓN . JUANITO SAUS . DYLAN CHANDLER . BIEL ROCA . VICENTE LÓPEZ . ARTUR PONSÀ",
-      "start": "2026-12-22T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/ferran-rico-group-w-alvaro-ocon-juanito-saus-dylan-chandler-biel-roca-vicente-lopez-artur-ponsa/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/22-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
       "id": "la-vol-ubaldo-llucia-pla-2026-12-23",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -628,28 +540,6 @@
       "image": null,
       "price": "12/15€",
       "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-around-the-space-band-w-miguel-villar-juan-pablo-balcazar-carlos-falanga-2026-12-23",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "AROUND THE SPACE BAND w/ MIGUEL VILLAR . JUAN PABLO BALCAZAR . CARLOS FALANGA",
-      "start": "2026-12-23T21:00:00.000Z",
-      "url": "https://23robadors.com/calendari/around-the-space-band-w-miguel-villar-juan-pablo-balcazar-carlos-falanga-46/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/10/LA-JAM.jpg",
-      "price": "5€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-tancat-2026-12-24",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "TANCAT",
-      "start": "2026-12-24T00:00:00.000Z",
-      "url": "https://23robadors.com/calendari/tancat-6/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/24.jpg",
-      "price": null,
-      "source": "tribe-events-api"
     },
     {
       "id": "la-vol-valius-karaoke-de-nadal-2026-12-25",
@@ -674,28 +564,6 @@
       "source": "html-text-pattern"
     },
     {
-      "id": "23robadors-nadal-jazz-w-martin-leiton-camil-arcarazo-toni-saigi-andreu-pitarch-2026-12-25",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "NADAL JAZZ w/ MARTIN LEITON . CAMIL ARCARAZO . TONI SAIGI . ANDREU PITARCH",
-      "start": "2026-12-25T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/nadal-jazz-w-martin-leiton-camil-arcarazo-toni-saigi-andreu-pitarch/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/25-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-carmen-amador-isabel-marsol-ruben-heras-victor-rosell-2026-12-26",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "CARMEN AMADOR . ISABEL MARSOL . RUBEN HERAS . VICTOR ROSELL",
-      "start": "2026-12-26T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/carmen-amador-isabel-marsol-ruben-heras-victor-rosell-3/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/26-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
       "id": "diobar-la-parranda-venezuela-2026-12-26",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -718,70 +586,15 @@
       "source": "html-text-pattern"
     },
     {
-      "id": "23robadors-raval-de-la-frontera-magda-mane-nito-albert-pons-sergio-difinizio-chus-tobalo-2026-12-27",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "RAVAL DE LA FRONTERA / MAGDA MAÑE . NITO . ALBERT PONS . SERGIO DIFINIZIO . CHUS TOBALO",
-      "start": "2026-12-27T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/raval-de-la-frontera-magda-mane-nito-albert-pons-sergio-difinizio-chus-tobalo-16/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/27-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-irene-zugaza-berta-villa-sandra-de-manuel-david-salgado-2026-12-28",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "IRENE ZUGAZA . BERTA VILLÀ . SANDRA DE MANUEL . DAVID SALGADO",
-      "start": "2026-12-28T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/irene-zugaza-berta-villa-sandra-de-manuel-david-salgado/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/28-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-biel-harper-quartet-w-frederico-vannini-aniol-torrents-josep-cordobes-2026-12-28",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "BIEL HARPER QUARTET w/ FREDERICO VANNINI . ANIOL TORRENTS . JOSEP CORDOBÉS",
-      "start": "2026-12-28T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/biel-harper-quartet-w-frederico-vannini-aniol-torrents-josep-cordobes/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/28-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-pere-martinez-concha-jimenez-oscar-soriano-oscar-puig-2026-12-29",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "PERE MARTINEZ . CONCHA JIMENEZ . OSCAR SORIANO . OSCAR PUIG",
-      "start": "2026-12-29T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/pere-martinez-concha-jimenez-oscar-soriano-oscar-puig/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/29-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-luismi-segurado-horacio-fumero-joan-casares-2026-12-29",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "LUISMI SEGURADO / HORACIO FUMERO / JOAN CASARES",
-      "start": "2026-12-29T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/luismi-segurado-horacio-fumero-joan-casares/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/29-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-around-the-space-band-w-miguel-villar-juan-pablo-balcazar-carlos-falanga-2026-12-30",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "AROUND THE SPACE BAND w/ MIGUEL VILLAR . JUAN PABLO BALCAZAR . CARLOS FALANGA",
-      "start": "2026-12-30T21:00:00.000Z",
-      "url": "https://23robadors.com/calendari/around-the-space-band-w-miguel-villar-juan-pablo-balcazar-carlos-falanga-47/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/10/LA-JAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
+      "id": "diobar-fede-rocha-project-jam-jaz-latino-2026-12-27",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Fede Rocha Project - Jam Jaz Latino",
+      "start": "2026-12-27T18:30:00.000Z",
+      "url": "https://diobarbcn.com/event/fede-rocha-project/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/a1c0e00d7d061f6d822a7b93299d8dc4c0b131bf/event_gallery_Av._Marqu%C3%A9s_de_la_Argentera__27.png?v=1796756074",
+      "price": "6.2€",
+      "source": "jsonld"
     },
     {
       "id": "l-heliogabal-el-cap-d-8217-any-a-l-8217-helio-amb-dj-cobo-2026-12-31",
@@ -880,6 +693,17 @@
       "url": "https://salavol.com/agenda/grumpys",
       "image": null,
       "price": "12€",
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-vol-grup-de-lectura-2027-02-03",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Grup de lectura",
+      "start": "2027-02-03T19:45:00.000Z",
+      "url": "https://salavol.com/agenda/grup-de-lectura",
+      "image": null,
+      "price": "10/12€",
       "source": "html-selectors"
     },
     {
