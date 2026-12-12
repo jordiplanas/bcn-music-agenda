@@ -1,62 +1,18 @@
 {
-  "generatedAt": "2026-12-11T21:46:08.858Z",
+  "generatedAt": "2026-12-12T20:30:10.564Z",
   "counts": {
-    "robadors": 37,
+    "robadors": 43,
     "deskomunal": 4,
     "diobar": 8,
+    "marula": 4,
+    "cat": 3,
+    "heliogabal": 40,
     "vol": 207
   },
   "errors": {
-    "marula": "https://marulacafe.com/wp-json/wp/v2/evento?per_page=30&_fields=id,slug,title,link -> HTTP 403",
-    "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403",
-    "cat": "fetch failed",
-    "heliogabal": "fetch failed"
+    "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403"
   },
   "events": [
-    {
-      "id": "23robadors-lidia-mora-conchi-jimenez-pol-jimenez-toni-abellan-2026-12-11",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "LIDIA MORA . CONCHI JIMENEZ . POL JIMENEZ . TONI ABELLAN",
-      "start": "2026-12-11T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/lidia-mora-conchi-jimenez-pol-jimenez-toni-abellan/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/11-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "la-vol-dahlia-2026-12-11",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Dahlia",
-      "start": "2026-12-11T20:30:00.000Z",
-      "url": "https://salavol.com/agenda/dahlia",
-      "image": null,
-      "price": "12/14€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-paul-motian-songbook-w-edu-pons-joan-torne-ernest-pipo-hector-tejedo-2026-12-11",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "PAUL MOTIAN SONGBOOK w/ EDU PONS . JOAN TORNÉ . ERNEST PIPÓ . HECTOR TEJEDO",
-      "start": "2026-12-11T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/paul-motian-songbook-w-edu-pons-joan-torne-ernest-pipo-hector-tejedo-2/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/11-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "la-deskomunal-ultima-volta-arana-club-2026-12-12",
-      "venue": "La Deskomunal",
-      "venueUrl": "https://ladeskomunal.coop",
-      "title": "ÚLTIMA VOLTA: ARAÑA CLUB",
-      "start": "2026-12-12T00:00:00.000Z",
-      "url": "https://ladeskomunal.coop/agenda/ultima-volta-arana-club/",
-      "image": "https://ladeskomunal.coop/wp-content/uploads/2026/10/12-12-aranya-scaled.png",
-      "price": null,
-      "source": "jsonld"
-    },
     {
       "id": "la-vol-all-dayer-aloud-oemb-lo-mueso-doblecapa-capitan-bazofia-salvaguarda-losado-banda-sorpresa-2026-12-12",
       "venue": "La Vol",
@@ -69,15 +25,26 @@
       "source": "html-selectors"
     },
     {
-      "id": "23robadors-oleandole-w-david-sanchez-sara-lilu-susana-escoda-frederico-vannini-guillermo-calliero-jose-catala-jordi-gaspar-ramon-olivares-2026-12-12",
+      "id": "23robadors-oleandole-w-david-sanchez-sara-lilu-violeta-barrio-frederico-vannini-guillermo-calliero-jose-catala-jordi-gaspar-ramon-olivares-2026-12-12",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
-      "title": "OLEANDOLE W/ DAVID SANCHEZ . SARA LILU . SUSANA ESCODA . FREDERICO VANNINI . GUILLERMO CALLIERO . JOSE CATALÀ . JORDI GASPAR . RAMON OLIVARES",
+      "title": "OLEANDOLE W/ DAVID SANCHEZ . SARA LILU . VIOLETA BARRIO . FREDERICO VANNINI . GUILLERMO CALLIERO . JOSE CATALÀ . JORDI GASPAR . RAMON OLIVARES",
       "start": "2026-12-12T20:00:00.000Z",
       "url": "https://23robadors.com/calendari/oleandole-w-david-sanchez-sara-lilu-violeta-barrio-frederico-vannini-guillermo-calliero-jose-catala-jordi-gaspar-ramon-olivares/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/12-FLAM-1.jpg",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/12-FLAM.jpg",
       "price": "10€",
       "source": "tribe-events-api"
+    },
+    {
+      "id": "l-heliogabal-carrera-blanca-menta-poleo-2026-12-12",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Carrera Blanca Menta Poleo",
+      "start": "2026-12-12T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/carrera-blanca-menta-poleo/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/CARRERA-BLANCA_cred_Paula-Rubio-4-1-Irene-Gonzalez-Lume-2-scaled.jpg",
+      "price": "12€",
+      "source": "html-text-pattern"
     },
     {
       "id": "la-deskomunal-ultima-volta-campionat-de-mus-2026-12-13",
@@ -102,15 +69,26 @@
       "source": "jsonld"
     },
     {
-      "id": "23robadors-irene-ribas-naranjita-de-triana-ariadna-pajaro-oscar-soriano-2026-12-13",
+      "id": "23robadors-ana-lorenzo-saray-perez-ariadna-pajaro-oscar-soriano-2026-12-13",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
-      "title": "IRENE RIBAS . NARANJITA DE TRIANA . ARIADNA PAJARO . OSCAR SORIANO",
+      "title": "ANA LORENZO . SARAY PEREZ . ARIADNA PAJARO . OSCAR SORIANO",
       "start": "2026-12-13T20:00:00.000Z",
       "url": "https://23robadors.com/calendari/ana-lorenzo-saray-perez-ariadna-pajaro-oscar-soriano/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/13-FLAM-1.jpg",
+      "image": "https://23robadors.com/wp-content/uploads/2026/11/13-FLAM.jpg",
       "price": "10€",
       "source": "tribe-events-api"
+    },
+    {
+      "id": "marula-cafe-j-glytta-2026-12-14",
+      "venue": "Marula Café",
+      "venueUrl": "https://marulacafe.com",
+      "title": "J Glytta",
+      "start": "2026-12-14T00:00:00.000Z",
+      "url": "https://marulacafe.com/evento/j-glytta-8/",
+      "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
+      "price": "9€",
+      "source": "html-text-pattern"
     },
     {
       "id": "23robadors-david-sanchez-nito-joel-dionisio-jesus-campos-2026-12-14",
@@ -133,6 +111,17 @@
       "image": "https://23robadors.com/wp-content/uploads/2026/11/14-JAZZ.jpg",
       "price": "10€",
       "source": "tribe-events-api"
+    },
+    {
+      "id": "marula-cafe-j-glytta-2026-12-15",
+      "venue": "Marula Café",
+      "venueUrl": "https://marulacafe.com",
+      "title": "J Glytta",
+      "start": "2026-12-15T00:00:00.000Z",
+      "url": "https://marulacafe.com/evento/j-glytta-3/",
+      "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
+      "price": "9€",
+      "source": "html-text-pattern"
     },
     {
       "id": "la-vol-abundance-radar-entrada-amb-consumicio-inclosa-2026-12-15",
@@ -223,6 +212,28 @@
       "source": "tribe-events-api"
     },
     {
+      "id": "el-cat-tradicionarius-festa-final-dels-tallers-del-cat-trad-tardor-26-2026-12-17",
+      "venue": "El CAT (Tradicionàrius)",
+      "venueUrl": "http://www.tradicionarius.cat",
+      "title": "Festa Final dels Tallers del CAT | +TRÀD Tardor’26",
+      "start": "2026-12-17T20:00:00.000Z",
+      "url": "http://www.tradicionarius.cat/ca/festa-final-dels-tallers-del-cat-_-_trad-tardor%E2%80%9926/programacio/2101",
+      "image": "http://www.tradicionarius.cat/ca_ES/media/42d498a3a367f4b9e183655d8470cc2d.cms_570_570_196_196__/Festa-Final-dels-Tallers-del-CAT---+TR%C3%80D-Tardor%E2%80%9926.png",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
+      "id": "l-heliogabal-el-micro-obert-2026-12-17",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "El Micro Obert",
+      "start": "2026-12-17T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/el-micro-obert-2/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-09-18-at-18.55.41.jpeg",
+      "price": "5€",
+      "source": "html-text-pattern"
+    },
+    {
       "id": "23robadors-sergi-felipe-trio-w-masa-kamaguchi-david-xirgu-2026-12-17",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
@@ -265,6 +276,17 @@
       "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/860c8b35f102b1596cf7f14b6bf8fc91ba25c93d/event_gallery_nuevo_cartel_clash.jpg?v=1796989046",
       "price": "8.26€",
       "source": "jsonld"
+    },
+    {
+      "id": "el-cat-tradicionarius-quico-el-celio-el-noi-i-el-mut-de-ferreries-i-nadal-al-cat-2026-12-18",
+      "venue": "El CAT (Tradicionàrius)",
+      "venueUrl": "http://www.tradicionarius.cat",
+      "title": "Quico el Célio, el Noi i el Mut de Ferreries I Nadal al CAT",
+      "start": "2026-12-18T20:30:00.000Z",
+      "url": "http://www.tradicionarius.cat/ca/quico-el-celio_-el-noi-i-el-mut-de-ferreries-i-nadal-al-cat/programacio/2098",
+      "image": "http://www.tradicionarius.cat/ca_ES/media/0d3883c54d5821b41b254b10a257cf72.cms_570_570_196_196__/Quico-el-C%C3%A9lio,-el-Noi-i-el-Mut-de-Ferreries-I-Nadal-al-CAT.png",
+      "price": null,
+      "source": "html-selectors"
     },
     {
       "id": "la-vol-humo-internacional-presenta-from-2026-12-18",
@@ -333,6 +355,17 @@
       "source": "tribe-events-api"
     },
     {
+      "id": "el-cat-tradicionarius-els-quatrevents-circuit-folc-2026-trad-tardor-26-2026-12-19",
+      "venue": "El CAT (Tradicionàrius)",
+      "venueUrl": "http://www.tradicionarius.cat",
+      "title": "Els Quatrevents | Circuit Folc 2026 | +TRÀD Tardor’26",
+      "start": "2026-12-19T20:30:00.000Z",
+      "url": "http://www.tradicionarius.cat/ca/els-quatrevents-_-circuit-folc-2026-_-_trad-tardor%E2%80%9926/programacio/2099",
+      "image": "http://www.tradicionarius.cat/ca_ES/media/83eda5c4e2d2109c361ecd5914316759.cms_570_570_196_196__/Els-Quatrevents---Circuit-Folc-2026---+TR%C3%80D-Tardor%E2%80%9926.png",
+      "price": null,
+      "source": "html-selectors"
+    },
+    {
       "id": "diobar-trio-feta-orquesta-en-diobar-2026-12-19",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -355,6 +388,17 @@
       "source": "tribe-events-api"
     },
     {
+      "id": "marula-cafe-dj-issi-2026-12-21",
+      "venue": "Marula Café",
+      "venueUrl": "https://marulacafe.com",
+      "title": "Dj Issi",
+      "start": "2026-12-21T00:00:00.000Z",
+      "url": "https://marulacafe.com/evento/dj-issi/",
+      "image": "https://marulacafe.com/wp-content/uploads/2025/02/engin-akyurt-VFKxeErl3O0-unsplash.jpg",
+      "price": "9€",
+      "source": "html-text-pattern"
+    },
+    {
       "id": "23robadors-fran-carmona-noelia-lucas-nito-joel-dionisio-2026-12-21",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
@@ -375,6 +419,17 @@
       "image": "https://23robadors.com/wp-content/uploads/2026/12/21-JAZZ.jpg",
       "price": "10€",
       "source": "tribe-events-api"
+    },
+    {
+      "id": "marula-cafe-j-glytta-2026-12-22",
+      "venue": "Marula Café",
+      "venueUrl": "https://marulacafe.com",
+      "title": "J Glytta",
+      "start": "2026-12-22T00:00:00.000Z",
+      "url": "https://marulacafe.com/evento/j-glytta-4/",
+      "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
+      "price": "9€",
+      "source": "html-text-pattern"
     },
     {
       "id": "23robadors-lidia-mora-conchi-jimenez-pol-jimenez-victor-rosell-2026-12-22",
@@ -443,6 +498,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "l-heliogabal-rita-valldeperas-2026-12-25",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Rita Valldeperas",
+      "start": "2026-12-25T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/rita-valldeperas/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/Rita-Valldeperas-3-Julius-Valldeperas-1-scaled.jpg",
+      "price": "15€",
+      "source": "html-text-pattern"
+    },
+    {
       "id": "23robadors-nadal-jazz-w-martin-leiton-camil-arcarazo-toni-saigi-andreu-pitarch-2026-12-25",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
@@ -474,6 +540,17 @@
       "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/b393306b7dd13b2c3ed099bf4c3541ac0961cfea/event_gallery_AFICHE_LA_PARRANDA_DIOBAR_26_12_2026.jpeg?v=1795627406",
       "price": "15.48€",
       "source": "jsonld"
+    },
+    {
+      "id": "l-heliogabal-glossip-2026-12-26",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Glossip",
+      "start": "2026-12-26T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/glossip/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/GLOSSIP-PROMO-4-Ester-Herrero-1-scaled.jpg",
+      "price": "10€",
+      "source": "html-text-pattern"
     },
     {
       "id": "diobar-fede-rocha-project-jam-jaz-latino-2026-12-27",
@@ -551,6 +628,17 @@
       "image": "https://23robadors.com/wp-content/uploads/2026/10/LA-JAM.jpg",
       "price": "10€",
       "source": "tribe-events-api"
+    },
+    {
+      "id": "l-heliogabal-el-cap-d-8217-any-a-l-8217-helio-amb-dj-cobo-2026-12-31",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "El Cap d&#8217;Any a l&#8217;Helio amb Dj Cobo",
+      "start": "2026-12-31T00:30:00.000Z",
+      "url": "https://www.heliogabal.com/cap-dany-2/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/HELIOGABAL-CAP_DANY_2026_POST.jpg",
+      "price": null,
+      "source": "html-text-pattern"
     },
     {
       "id": "la-vol-gudar-los-mals-menors-2027-01-08",
