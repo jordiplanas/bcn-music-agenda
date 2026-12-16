@@ -1,84 +1,18 @@
 {
-  "generatedAt": "2026-12-14T22:05:41.987Z",
+  "generatedAt": "2026-12-16T00:58:41.070Z",
   "counts": {
-    "robadors": 31,
+    "robadors": 25,
     "deskomunal": 1,
     "diobar": 7,
     "marula": 5,
     "cat": 3,
     "heliogabal": 40,
-    "vol": 208
+    "vol": 209
   },
   "errors": {
     "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403"
   },
   "events": [
-    {
-      "id": "23robadors-david-sanchez-nito-joel-dionisio-jesus-campos-2026-12-14",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "DAVID SANCHEZ . NITO . JOEL DIONISIO . JESUS CAMPOS",
-      "start": "2026-12-14T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/david-sanchez-nito-joel-dionisio-jesus-campos-2/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/14-FLAM-1.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-ravel-marques-quartet-w-sergei-maltsev-vincenzo-pellegrino-juan-pablo-egusquiza-2026-12-14",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "RAVEL MARQUES QUARTET w/ SERGEI MALTSEV . VINCENZO PELLEGRINO . JUAN PABLO EGÚSQUIZA",
-      "start": "2026-12-14T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/ravel-marques-quartet-w-sergei-maltsev-vincenzo-pellegrino-juan-pablo-egusquiza/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/14-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "marula-cafe-j-glytta-2026-12-15",
-      "venue": "Marula Café",
-      "venueUrl": "https://marulacafe.com",
-      "title": "J Glytta",
-      "start": "2026-12-15T00:00:00.000Z",
-      "url": "https://marulacafe.com/evento/j-glytta-3/",
-      "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
-      "price": "9€",
-      "source": "html-text-pattern"
-    },
-    {
-      "id": "la-vol-abundance-radar-entrada-amb-consumicio-inclosa-2026-12-15",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Abundance Radar (entrada amb consumició inclosa)",
-      "start": "2026-12-15T18:30:00.000Z",
-      "url": "https://salavol.com/agenda/abundance-radar-3",
-      "image": null,
-      "price": "3.5€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-palo-santo-vanesa-cortes-ainhoa-lara-albert-pons-alvaro-lopez-2026-12-15",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "«PALO SANTO» VANESA CORTES . AINHOA LARA . ALBERT PONS . ALVARO LOPEZ",
-      "start": "2026-12-15T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/palo-santo-vanesa-cortes-ainhoa-lara-albert-pons-alvaro-lopez-39/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/15-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-nil-nieto-quartet-w-guillaume-coulbois-jordi-herrera-pol-marti-2026-12-15",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "NIL NIETO QUARTET w/ GUILLAUME COULBOIS . JORDI HERRERA . POL MARTÍ",
-      "start": "2026-12-15T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/nil-nieto-quartet-w-guillaume-coulbois-jordi-herrera-pol-marti/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/15-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
     {
       "id": "la-vol-linalab-band-amb-roger-pibernat-espinoza-2026-12-16",
       "venue": "La Vol",
@@ -289,14 +223,14 @@
       "source": "html-selectors"
     },
     {
-      "id": "diobar-trio-feta-orquesta-en-diobar-2026-12-19",
+      "id": "diobar-pena-argentina-expansion-folclore-argentino-2026-12-20",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
-      "title": "Trio Feta Orquesta en Diobar!",
-      "start": "2026-12-19T22:30:00.000Z",
-      "url": "https://diobarbcn.com/event/trio-feta-en-diobar/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/36c744112941c043eab2095895a50331addc1f99/event_gallery_Cartel_Grunge_de_Tr%C3%ADo_Feta_en_Diobar.png?v=1794921845",
-      "price": "12.38€",
+      "title": "Peña Argentina Expansión - Folclore Argentino",
+      "start": "2026-12-20T18:00:00.000Z",
+      "url": "https://diobarbcn.com/event/pena-argentina-expansion-folclore-argentino/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/7882abe8ad9c735dea43d81e19cb407c2116fa7d/event_gallery_PE%C3%91A_EXPANSION_DICIEMBRE.png?v=1796728216",
+      "price": "8.26€",
       "source": "jsonld"
     },
     {
@@ -531,6 +465,17 @@
       "source": "tribe-events-api"
     },
     {
+      "id": "marula-cafe-j-glytta-2026-12-29",
+      "venue": "Marula Café",
+      "venueUrl": "https://marulacafe.com",
+      "title": "J Glytta",
+      "start": "2026-12-29T00:30:00.000Z",
+      "url": "https://marulacafe.com/evento/j-glytta-5/",
+      "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
+      "price": "9€",
+      "source": "html-text-pattern"
+    },
+    {
       "id": "23robadors-pere-martinez-concha-jimenez-oscar-soriano-oscar-puig-2026-12-29",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
@@ -575,6 +520,28 @@
       "source": "html-text-pattern"
     },
     {
+      "id": "l-heliogabal-papa-topo-2027-01-02",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Papa Topo",
+      "start": "2027-01-02T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/papa-topo/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/Papa-Topo-Emasculacion-Adria-Josep-Arbona-Orero.png",
+      "price": "12€",
+      "source": "html-text-pattern"
+    },
+    {
+      "id": "l-heliogabal-el-micro-obert-2027-01-07",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "El Micro Obert",
+      "start": "2027-01-07T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/el-micro-obert-3/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-16.47.07.jpeg",
+      "price": "5€",
+      "source": "html-text-pattern"
+    },
+    {
       "id": "la-vol-gudar-los-mals-menors-2027-01-08",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -595,6 +562,28 @@
       "image": null,
       "price": "13/18€",
       "source": "html-selectors"
+    },
+    {
+      "id": "l-heliogabal-ant-colony-monte-vista-drive-2027-01-09",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Ant Colony Monte Vista Drive",
+      "start": "2027-01-09T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/ant-colony-monte-vista-drive/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/Ant-Colony-Alberto-Lozano-Gonzalez-alozanowwwld-1.jpg",
+      "price": "12€",
+      "source": "html-text-pattern"
+    },
+    {
+      "id": "l-heliogabal-mateusagarra-i-els-nens-perduts-2027-01-14",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Mateusagarra i els Nens Perduts",
+      "start": "2027-01-14T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/mateusagarra-i-els-nens-perduts/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/IMG_2496-2-Joana-Subirats-Ivern-1-scaled.jpg",
+      "price": "10€",
+      "source": "html-text-pattern"
     },
     {
       "id": "la-vol-camaleonica-2027-01-14",
@@ -630,6 +619,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "l-heliogabal-amante-laffon-finde-fantasma-2027-01-16",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Amante Laffón Finde Fantasma",
+      "start": "2027-01-16T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/amante-laffon-finde-fantasma/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/AMANTE-LAFFON-FINDE-FANTASMA-barcelona-Mayte-Artica-1.png",
+      "price": "12€",
+      "source": "html-text-pattern"
+    },
+    {
       "id": "la-vol-festival-empremtes-naia-2027-01-21",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -650,6 +650,28 @@
       "image": null,
       "price": "10/12€",
       "source": "html-selectors"
+    },
+    {
+      "id": "l-heliogabal-medio-roto-ira-digital-2027-01-22",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Medio Roto Ira Digital",
+      "start": "2027-01-22T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/medio-roto-ira-digital/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/Medio-Roto-medio-roto-1-scaled.png",
+      "price": "10€",
+      "source": "html-text-pattern"
+    },
+    {
+      "id": "l-heliogabal-can-8217-t-keep-us-down-pre-show-2027-01-28",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Can&#8217;t Keep Us Down Pre-show",
+      "start": "2027-01-28T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/warm-up/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/Cant-Keep-Us-Down-Barcelona.jpeg",
+      "price": "10€",
+      "source": "html-text-pattern"
     },
     {
       "id": "la-vol-chavalada-sound-presenta-grumpys-2027-01-29",
@@ -814,6 +836,17 @@
       "url": "https://salavol.com/agenda/chavalada-sound-presenta-baf",
       "image": null,
       "price": "12€",
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-vol-chavalada-sound-presenta-declive-2027-05-22",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Chavalada Sound presenta: Declive",
+      "start": "2027-05-22T20:30:00.000Z",
+      "url": "https://salavol.com/agenda/chavalada-sound-presenta-declive",
+      "image": null,
+      "price": "12/15€",
       "source": "html-selectors"
     },
     {
