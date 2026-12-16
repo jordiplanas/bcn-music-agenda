@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T00:58:41.070Z",
+  "generatedAt": "2026-12-16T15:52:18.393Z",
   "counts": {
-    "robadors": 25,
+    "robadors": 35,
     "deskomunal": 1,
     "diobar": 7,
-    "marula": 5,
+    "marula": 4,
     "cat": 3,
     "heliogabal": 40,
     "vol": 209
@@ -403,7 +403,7 @@
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
       "title": "Glossip",
-      "start": "2026-12-26T20:30:00.000Z",
+      "start": "2026-12-26T21:30:00.000Z",
       "url": "https://www.heliogabal.com/glossip/",
       "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/GLOSSIP-PROMO-4-Ester-Herrero-1-scaled.jpg",
       "price": "10€",
