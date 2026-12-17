@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T15:52:18.393Z",
+  "generatedAt": "2026-12-17T11:31:06.634Z",
   "counts": {
-    "robadors": 35,
+    "robadors": 41,
     "deskomunal": 1,
     "diobar": 7,
     "marula": 4,
@@ -13,28 +13,6 @@
     "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403"
   },
   "events": [
-    {
-      "id": "la-vol-linalab-band-amb-roger-pibernat-espinoza-2026-12-16",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Linalab Band amb Roger Pibernat + Espinoza",
-      "start": "2026-12-16T19:45:00.000Z",
-      "url": "https://salavol.com/agenda/linalab-band-amb-roger-pibernat-espinoza",
-      "image": null,
-      "price": "10/12€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-around-the-space-band-w-miguel-villar-juan-pablo-balcazar-carlos-falanga-2026-12-16",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "AROUND THE SPACE BAND w/ MIGUEL VILLAR . JUAN PABLO BALCAZAR . CARLOS FALANGA",
-      "start": "2026-12-16T21:00:00.000Z",
-      "url": "https://23robadors.com/calendari/around-the-space-band-w-miguel-villar-juan-pablo-balcazar-carlos-falanga-45/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/10/LA-JAM.jpg",
-      "price": "5€",
-      "source": "tribe-events-api"
-    },
     {
       "id": "diobar-mentes-emergentes-presenta-terzer-mundo-ravales-macumba-ultramort-2026-12-17",
       "venue": "Diobar",
@@ -102,13 +80,13 @@
       "source": "tribe-events-api"
     },
     {
-      "id": "la-deskomunal-ultima-volta-dj-grosz-2026-12-18",
+      "id": "la-deskomunal-ultima-volta-dj-nafrat-dj-grosz-2026-12-18",
       "venue": "La Deskomunal",
       "venueUrl": "https://ladeskomunal.coop",
-      "title": "ÚLTIMA VOLTA: DJ GROSZ",
+      "title": "ÚLTIMA VOLTA: DJ NAFRAT + DJ GROSZ",
       "start": "2026-12-18T00:00:00.000Z",
       "url": "https://ladeskomunal.coop/agenda/ultima-volta-dj-grosz/",
-      "image": "https://ladeskomunal.coop/wp-content/uploads/2026/10/12-18-S-Grosz-scaled.png",
+      "image": "https://ladeskomunal.coop/wp-content/uploads/2026/10/12-18-S-Grosz-Nafrat-scaled.png",
       "price": null,
       "source": "jsonld"
     },
