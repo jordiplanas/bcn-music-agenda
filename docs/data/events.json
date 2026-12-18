@@ -1,95 +1,18 @@
 {
-  "generatedAt": "2026-12-17T11:31:06.634Z",
+  "generatedAt": "2026-12-18T10:59:57.673Z",
   "counts": {
-    "robadors": 41,
+    "robadors": 24,
     "deskomunal": 1,
-    "diobar": 7,
+    "diobar": 6,
     "marula": 4,
-    "cat": 3,
+    "cat": 2,
     "heliogabal": 40,
-    "vol": 209
+    "vol": 211
   },
   "errors": {
     "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403"
   },
   "events": [
-    {
-      "id": "diobar-mentes-emergentes-presenta-terzer-mundo-ravales-macumba-ultramort-2026-12-17",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Mentes Emergentes Presenta: Terzer Mundo, Ravales & Macumba Ultramort",
-      "start": "2026-12-17T19:00:00.000Z",
-      "url": "https://diobarbcn.com/event/mentes-emergentes-diobar-barcelona/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/7a7676f147f1b6858f54dd48be75eeb852ed3709/event_gallery_Flyer_17_TZM.jpg?v=1794271978",
-      "price": "10€",
-      "source": "jsonld"
-    },
-    {
-      "id": "la-vol-buc1-segona-regional-2026-12-17",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Buc1 + Segona regional",
-      "start": "2026-12-17T19:45:00.000Z",
-      "url": "https://salavol.com/agenda/buc1-segona-regional",
-      "image": null,
-      "price": "12/12€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-lidia-mora-ruth-quesada-iwan-el-frances-genis-denur-2026-12-17",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "LIDIA MORA . RUTH QUESADA . IWAN EL FRANCES . GENIS DENUR",
-      "start": "2026-12-17T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/lidia-mora-ruth-quesada-iwan-el-frances-genis-denur/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/17-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "el-cat-tradicionarius-festa-final-dels-tallers-del-cat-trad-tardor-26-2026-12-17",
-      "venue": "El CAT (Tradicionàrius)",
-      "venueUrl": "http://www.tradicionarius.cat",
-      "title": "Festa Final dels Tallers del CAT | +TRÀD Tardor’26",
-      "start": "2026-12-17T20:00:00.000Z",
-      "url": "http://www.tradicionarius.cat/ca/festa-final-dels-tallers-del-cat-_-_trad-tardor%E2%80%9926/programacio/2101",
-      "image": "http://www.tradicionarius.cat/ca_ES/media/42d498a3a367f4b9e183655d8470cc2d.cms_570_570_196_196__/Festa-Final-dels-Tallers-del-CAT---+TR%C3%80D-Tardor%E2%80%9926.png",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "l-heliogabal-el-micro-obert-2026-12-17",
-      "venue": "L'Heliogàbal",
-      "venueUrl": "https://www.heliogabal.com",
-      "title": "El Micro Obert",
-      "start": "2026-12-17T20:30:00.000Z",
-      "url": "https://www.heliogabal.com/el-micro-obert-2/",
-      "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-09-18-at-18.55.41.jpeg",
-      "price": "5€",
-      "source": "html-text-pattern"
-    },
-    {
-      "id": "23robadors-sergi-felipe-trio-w-masa-kamaguchi-david-xirgu-2026-12-17",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "SERGI FELIPE TRÍO w/ MASA KAMAGUCHI . DAVID XIRGU",
-      "start": "2026-12-17T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/sergi-felipe-trio-w-masa-kamaguchi-david-xirgu/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/17-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "la-deskomunal-ultima-volta-dj-nafrat-dj-grosz-2026-12-18",
-      "venue": "La Deskomunal",
-      "venueUrl": "https://ladeskomunal.coop",
-      "title": "ÚLTIMA VOLTA: DJ NAFRAT + DJ GROSZ",
-      "start": "2026-12-18T00:00:00.000Z",
-      "url": "https://ladeskomunal.coop/agenda/ultima-volta-dj-grosz/",
-      "image": "https://ladeskomunal.coop/wp-content/uploads/2026/10/12-18-S-Grosz-Nafrat-scaled.png",
-      "price": null,
-      "source": "jsonld"
-    },
     {
       "id": "23robadors-irene-ribas-nito-violeta-barrio-jose-maria-ponce-2026-12-18",
       "venue": "23Robadors",
@@ -388,13 +311,13 @@
       "source": "html-text-pattern"
     },
     {
-      "id": "diobar-fede-rocha-project-jam-jaz-latino-2026-12-27",
+      "id": "diobar-fede-rocha-project-jam-jazz-latino-2026-12-27",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
-      "title": "Fede Rocha Project - Jam Jaz Latino",
+      "title": "Fede Rocha Project - Jam Jazz Latino",
       "start": "2026-12-27T18:30:00.000Z",
       "url": "https://diobarbcn.com/event/fede-rocha-project/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/a1c0e00d7d061f6d822a7b93299d8dc4c0b131bf/event_gallery_Av._Marqu%C3%A9s_de_la_Argentera__27.png?v=1796756074",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/a1c0e00d7d061f6d822a7b93299d8dc4c0b131bf/event_gallery_Av._Marqu%C3%A9s_de_la_Argentera__27.png?v=1797528388",
       "price": "6.2€",
       "source": "jsonld"
     },
@@ -718,6 +641,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "la-vol-pavvla-2027-02-20",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Pavvla",
+      "start": "2027-02-20T20:30:00.000Z",
+      "url": "https://salavol.com/agenda/pavvla",
+      "image": null,
+      "price": "18€",
+      "source": "html-selectors"
+    },
+    {
       "id": "la-vol-curtcircuit-the-crab-apples-2027-03-06",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -814,6 +748,17 @@
       "url": "https://salavol.com/agenda/chavalada-sound-presenta-baf",
       "image": null,
       "price": "12€",
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-vol-gps17-go-cactus-2027-05-13",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "GPS17: Go Cactus",
+      "start": "2027-05-13T20:30:00.000Z",
+      "url": "https://salavol.com/agenda/gps17-go-cactus",
+      "image": null,
+      "price": "10/12€",
       "source": "html-selectors"
     },
     {
