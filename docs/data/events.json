@@ -1,84 +1,18 @@
 {
-  "generatedAt": "2026-12-18T10:59:57.673Z",
+  "generatedAt": "2026-12-19T10:32:33.052Z",
   "counts": {
-    "robadors": 24,
+    "robadors": 25,
     "deskomunal": 1,
-    "diobar": 6,
+    "diobar": 8,
     "marula": 4,
-    "cat": 2,
+    "cat": 1,
     "heliogabal": 40,
-    "vol": 211
+    "vol": 212
   },
   "errors": {
     "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403"
   },
   "events": [
-    {
-      "id": "23robadors-irene-ribas-nito-violeta-barrio-jose-maria-ponce-2026-12-18",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "IRENE RIBAS . NITO . VIOLETA BARRIO . JOSE MARIA PONCE",
-      "start": "2026-12-18T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/irene-ribas-nito-violeta-barrio-jose-maria-ponce/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/18-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "diobar-clash-city-rockers-the-basement-tapes-234-2026-12-18",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Clash City Rockers ::: «The Basement Tapes #234»",
-      "start": "2026-12-18T20:00:00.000Z",
-      "url": "https://diobarbcn.com/event/city-rockers-the-basement-tapes-234/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/860c8b35f102b1596cf7f14b6bf8fc91ba25c93d/event_gallery_nuevo_cartel_clash.jpg?v=1796989046",
-      "price": "8.26€",
-      "source": "jsonld"
-    },
-    {
-      "id": "el-cat-tradicionarius-quico-el-celio-el-noi-i-el-mut-de-ferreries-i-nadal-al-cat-2026-12-18",
-      "venue": "El CAT (Tradicionàrius)",
-      "venueUrl": "http://www.tradicionarius.cat",
-      "title": "Quico el Célio, el Noi i el Mut de Ferreries I Nadal al CAT",
-      "start": "2026-12-18T20:30:00.000Z",
-      "url": "http://www.tradicionarius.cat/ca/quico-el-celio_-el-noi-i-el-mut-de-ferreries-i-nadal-al-cat/programacio/2098",
-      "image": "http://www.tradicionarius.cat/ca_ES/media/0d3883c54d5821b41b254b10a257cf72.cms_570_570_196_196__/Quico-el-C%C3%A9lio,-el-Noi-i-el-Mut-de-Ferreries-I-Nadal-al-CAT.png",
-      "price": null,
-      "source": "html-selectors"
-    },
-    {
-      "id": "la-vol-humo-internacional-presenta-from-2026-12-18",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Humo Internacional presenta: From",
-      "start": "2026-12-18T20:30:00.000Z",
-      "url": "https://salavol.com/agenda/humo-internacional-presenta-from",
-      "image": null,
-      "price": "15.20/18€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-clara-martinez-quintet-w-gregori-hollis-jofre-fite-manuel-luque-cecilia-collaco-2026-12-18",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "CLARA MARTÍNEZ QUINTET w/ GREGORI HOLLIS . JOFRE FITÉ . MANUEL LUQUE . CECÍLIA COLLAÇO",
-      "start": "2026-12-18T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/clara-martinez-quintet-w-gregori-hollis-jofre-fite-manuel-luque-cecilia-collaco/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/11/18-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "diobar-latin-underground-el-combo-de-la-brava-2026-12-18",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Latin Underground! ::: El Combo de la Brava",
-      "start": "2026-12-18T22:30:00.000Z",
-      "url": "https://diobarbcn.com/event/el-combo-de-la-brava-barcelona/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/063e0abb3862ccee8fd1b8b5e57349108936a365/event_gallery_Cartel_de_salsa_brava_a_las_23_30_h.png?v=1795628733",
-      "price": "8.26€",
-      "source": "jsonld"
-    },
     {
       "id": "diobar-no-plan-b-halldor-mar-the-basement-tapes-235-2026-12-19",
       "venue": "Diobar",
@@ -188,6 +122,17 @@
       "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
       "price": "9€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "diobar-concierto-de-navidad-8211-rockschool-barcelona-2026-12-22",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Concierto de Navidad &#8211; Rockschool Barcelona",
+      "start": "2026-12-22T18:00:00.000Z",
+      "url": "https://diobarbcn.com/event/concierto-de-navidad-rockschool-barcelona/",
+      "image": "http://diobarbcn.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.57.jpeg",
+      "price": null,
+      "source": "jsonld"
     },
     {
       "id": "23robadors-lidia-mora-conchi-jimenez-pol-jimenez-victor-rosell-2026-12-22",
@@ -311,6 +256,17 @@
       "source": "html-text-pattern"
     },
     {
+      "id": "diobar-yakaleo-vol-8-perreo-dancehall-y-decembrino-sabado-26-de-diciembre-2026-12-26",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Yakaleo vol. 8, Perreo, dancehall y decembrino - Sábado 26 de diciembre",
+      "start": "2026-12-26T22:59:00.000Z",
+      "url": "https://diobarbcn.com/event/yakaleo-vol-8-perreo-dancehall/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/53ca2b9acb524b079f0cff9ebf5fc1d3e491a35b/event_gallery_Pegado_09_12_2026_a_la_s__11.17.31_a.m..png?v=1796811611",
+      "price": "8.3€",
+      "source": "jsonld"
+    },
+    {
       "id": "diobar-fede-rocha-project-jam-jazz-latino-2026-12-27",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -432,6 +388,17 @@
       "source": "html-text-pattern"
     },
     {
+      "id": "diobar-ano-nuevo-chileno-en-diobar-2027-01-03",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Año Nuevo Chileno en Diobar!",
+      "start": "2027-01-03T17:30:00.000Z",
+      "url": "https://diobarbcn.com/event/ano-nuevo-chileno-en-diobar/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/ae0c7d1cb82832ba28c779e50d6ae990fbc7e979/event_gallery_AFICHE_A%C3%91O_NUEVO_CHILENO_3-01.png?v=1797437447",
+      "price": "6.2€",
+      "source": "jsonld"
+    },
+    {
       "id": "l-heliogabal-el-micro-obert-2027-01-07",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -452,6 +419,17 @@
       "image": null,
       "price": "12/15€",
       "source": "html-selectors"
+    },
+    {
+      "id": "l-heliogabal-minoria-montflorit-2027-01-08",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Minoria Montflorit",
+      "start": "2027-01-08T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/minoria-montflorit/",
+      "image": null,
+      "price": "8€",
+      "source": "html-text-pattern"
     },
     {
       "id": "la-vol-tronkas-ramona-flores-2027-01-09",
@@ -476,6 +454,17 @@
       "source": "html-text-pattern"
     },
     {
+      "id": "diobar-luis-blanco-the-black-angels-presentacion-de-rehearsals-vol-ii-2027-01-14",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "LUIS BLANCO & THE BLACK ANGELS · PRESENTACIÓN DE «REHEARSALS VOL. II",
+      "start": "2027-01-14T19:30:00.000Z",
+      "url": "https://diobarbcn.com/event/luis-blanco-the-black-angels-presentacion-de-rehearsals-vol-ii/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/4bfecedee6b830bf156f9c10b8f68c6feba47ea3/event_gallery_WhatsApp_Image_2026-12-11_at_18.58.58.jpeg?v=1797596137",
+      "price": "10.32€",
+      "source": "jsonld"
+    },
+    {
       "id": "l-heliogabal-mateusagarra-i-els-nens-perduts-2027-01-14",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -496,6 +485,17 @@
       "image": null,
       "price": "12/14€",
       "source": "html-selectors"
+    },
+    {
+      "id": "l-heliogabal-asra3-2027-01-15",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Asra3",
+      "start": "2027-01-15T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/oval-asra3/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/Asra3-Alvaro-Delgado.jpg",
+      "price": "9€",
+      "source": "html-text-pattern"
     },
     {
       "id": "la-vol-roy-borland-2027-01-15",
@@ -564,6 +564,17 @@
       "source": "html-text-pattern"
     },
     {
+      "id": "l-heliogabal-d-dramatico-prenda-2027-01-23",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "d.dramático PRENDA",
+      "start": "2027-01-23T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/d-dramatico-prenda/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/d.dramatico-Alvaro-Delgado-scaled.jpg",
+      "price": "12€",
+      "source": "html-text-pattern"
+    },
+    {
       "id": "l-heliogabal-can-8217-t-keep-us-down-pre-show-2027-01-28",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -572,6 +583,17 @@
       "url": "https://www.heliogabal.com/warm-up/",
       "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/Cant-Keep-Us-Down-Barcelona.jpeg",
       "price": "10€",
+      "source": "html-text-pattern"
+    },
+    {
+      "id": "l-heliogabal-miniver-2027-01-29",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Míniver",
+      "start": "2027-01-29T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/miniver/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/Miniver-MINIVER.png",
+      "price": "7€",
       "source": "html-text-pattern"
     },
     {
@@ -584,6 +606,17 @@
       "image": null,
       "price": "12€",
       "source": "html-selectors"
+    },
+    {
+      "id": "l-heliogabal-emilio-jose-2027-01-30",
+      "venue": "L'Heliogàbal",
+      "venueUrl": "https://www.heliogabal.com",
+      "title": "Emilio José",
+      "start": "2027-01-30T20:30:00.000Z",
+      "url": "https://www.heliogabal.com/emilio-jose/",
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/foto-emilio-jose-2-Alvaro-Delgado.jpg",
+      "price": "15€",
+      "source": "html-text-pattern"
     },
     {
       "id": "la-vol-grup-de-lectura-2027-02-03",
@@ -649,6 +682,17 @@
       "url": "https://salavol.com/agenda/pavvla",
       "image": null,
       "price": "18€",
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-vol-knats-2027-02-26",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Knats",
+      "start": "2027-02-26T20:30:00.000Z",
+      "url": "https://salavol.com/agenda/knats",
+      "image": null,
+      "price": "22.05€",
       "source": "html-selectors"
     },
     {
