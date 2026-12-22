@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T12:44:50.787Z",
+  "generatedAt": "2026-12-22T12:31:37.577Z",
   "counts": {
-    "robadors": 25,
+    "robadors": 50,
     "deskomunal": 0,
-    "diobar": 6,
-    "marula": 5,
+    "diobar": 7,
+    "marula": 4,
     "cat": 0,
     "heliogabal": 40,
     "vol": 213
@@ -13,39 +13,6 @@
     "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403"
   },
   "events": [
-    {
-      "id": "23robadors-fran-carmona-noelia-lucas-nito-joel-dionisio-2026-12-21",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "FRAN CARMONA . NOELIA LUCAS . NITO . JOEL DIONISIO",
-      "start": "2026-12-21T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/fran-carmona-noelia-lucas-nito-joel-dionisio/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/21-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-sara-lilu-8217-s-vocal-jam-w-sara-lilu-alesander-pena-ot-granados-enric-fuster-2026-12-21",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "SARA LILU&#8217;S VOCAL JAM w/ SARA LILU . ALESANDER PEÑA . OT GRANADOS . ENRIC FUSTER",
-      "start": "2026-12-21T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/sara-lilus-vocal-jam-w-sara-lilu-alesander-pena-ot-granados-enric-fuster/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/21-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "marula-cafe-j-glytta-2026-12-22",
-      "venue": "Marula Café",
-      "venueUrl": "https://marulacafe.com",
-      "title": "J Glytta",
-      "start": "2026-12-22T00:00:00.000Z",
-      "url": "https://marulacafe.com/evento/j-glytta-4/",
-      "image": "https://marulacafe.com/wp-content/uploads/2026/08/yulie.jpg",
-      "price": "9€",
-      "source": "html-text-pattern"
-    },
     {
       "id": "diobar-concierto-de-navidad-8211-rockschool-barcelona-2026-12-22",
       "venue": "Diobar",
@@ -80,10 +47,10 @@
       "source": "tribe-events-api"
     },
     {
-      "id": "la-vol-ubaldo-llucia-pla-2026-12-23",
+      "id": "la-vol-ubaldo-les-espurnes-llucia-pla-2026-12-23",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
-      "title": "Ubaldo + Llúcia Pla",
+      "title": "Ubaldo & Les Espurnes + Llúcia Pla",
       "start": "2026-12-23T19:45:00.000Z",
       "url": "https://salavol.com/agenda/ubaldo-llucia-pla",
       "image": null,
@@ -133,6 +100,17 @@
       "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/Rita-Valldeperas-3-Julius-Valldeperas-1-scaled.jpg",
       "price": "15€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "diobar-asalto-navideno-vol-25-2026-12-25",
+      "venue": "Diobar",
+      "venueUrl": "https://diobarbcn.com",
+      "title": "Asalto Navideño Vol.25",
+      "start": "2026-12-25T21:00:00.000Z",
+      "url": "https://diobarbcn.com/event/asalto-navideno-vol-25/",
+      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/2119f5d61e858b63074b14b0c5706d6983f01af3/event_gallery_AFICHE_ASALTO_NAVIDE%C3%91O.jpeg?v=1797897085",
+      "price": "10.32€",
+      "source": "jsonld"
     },
     {
       "id": "23robadors-nadal-jazz-w-martin-leiton-camil-arcarazo-toni-saigi-andreu-pitarch-2026-12-25",
@@ -289,6 +267,17 @@
       "source": "tribe-events-api"
     },
     {
+      "id": "23robadors-tancat-2026-12-31",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "TANCAT",
+      "start": "2026-12-31T00:00:00.000Z",
+      "url": "https://23robadors.com/calendari/tancat-7/",
+      "image": null,
+      "price": null,
+      "source": "tribe-events-api"
+    },
+    {
       "id": "l-heliogabal-el-cap-d-8217-any-a-l-8217-helio-amb-dj-cobo-2026-12-31",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -298,6 +287,28 @@
       "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/HELIOGABAL-CAP_DANY_2026_POST.jpg",
       "price": null,
       "source": "html-text-pattern"
+    },
+    {
+      "id": "23robadors-vanesa-cortes-mar-cobo-nito-albert-pons-2027-01-01",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "VANESA CORTES . MAR COBO . NITO . ALBERT PONS",
+      "start": "2027-01-01T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/vanesa-cortes-mar-cobo-nito-albert-pons/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/1-FLAM-1.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-raval-de-la-frontera-magda-mane-nito-albert-pons-sergio-di-finizio-chus-tobalo-2027-01-02",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "«RAVAL DE LA FRONTERA» MAGDA MAÑE . NITO . ALBERT PONS . SERGIO DI FINIZIO . CHUS TOBALO",
+      "start": "2027-01-02T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/raval-de-la-frontera-magda-mane-nito-albert-pons-sergio-di-finizio-chus-tobalo-5/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/2-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "l-heliogabal-papa-topo-2027-01-02",
@@ -322,6 +333,17 @@
       "source": "jsonld"
     },
     {
+      "id": "23robadors-chel-de-la-miguela-divina-cortes-nito-paco-heredia-2027-01-03",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "CHEL DE LA MIGUELA . DIVINA CORTES . NITO . PACO HEREDIA",
+      "start": "2027-01-03T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/chel-de-la-miguela-divina-cortes-nito-paco-heredia/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/3-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "marula-cafe-dj-issi-2027-01-04",
       "venue": "Marula Café",
       "venueUrl": "https://marulacafe.com",
@@ -331,6 +353,17 @@
       "image": "https://marulacafe.com/wp-content/uploads/2025/02/engin-akyurt-VFKxeErl3O0-unsplash.jpg",
       "price": "10€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "23robadors-monica-la-chicuela-pili-rodriguez-adan-perez-joni-sanchez-2027-01-04",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "MONICA LA CHICUELA . PILI RODRIGUEZ . ADAN PEREZ . JONI SANCHEZ",
+      "start": "2027-01-04T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/monica-la-chicuela-pili-rodriguez-adan-perez-joni-sanchez/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/4-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "la-vol-fava-fest-2027-2027-01-05",
@@ -344,15 +377,70 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-luis-el-chico-lidia-laserna-albert-pons-sergio-difinizio-israel-rockygitano-2027-01-05",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "LUIS EL CHICO . LIDIA LASERNA . ALBERT PONS . SERGIO DIFINIZIO . ISRAEL ROCKYGITANO",
+      "start": "2027-01-05T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/luis-el-chico-lidia-laserna-albert-pons-sergio-difinizio-israel-rockygitano/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/5-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-sophia-oster-trio-w-mauro-battisti-rai-paz-2027-01-05",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "SOPHIA OSTER TRIO w/ MAURO BATTISTI . RAI PAZ",
+      "start": "2027-01-05T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/sophia-oster-trio-w-mauro-battisti-rai-paz/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/5-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-la-jam-de-jazz-w-around-the-space-band-2027-01-06",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "LA JAM DE JAZZ w/ AROUND THE SPACE BAND",
+      "start": "2027-01-06T21:00:00.000Z",
+      "url": "https://23robadors.com/calendari/la-jam-de-jazz-w-around-the-space-band/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/LA-JAM-DE-JAZZ.jpg",
+      "price": "5€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-isaias-sanchez-sandra-de-manuel-nito-oscar-soriano-2027-01-07",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "ISAIAS SANCHEZ . SANDRA DE MANUEL . NITO . OSCAR SORIANO",
+      "start": "2027-01-07T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/isaias-sanchez-sandra-de-manuel-nito-oscar-soriano-2/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/7-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "l-heliogabal-el-micro-obert-2027-01-07",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
       "title": "El Micro Obert",
       "start": "2027-01-07T20:30:00.000Z",
       "url": "https://www.heliogabal.com/el-micro-obert-3/",
-      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-16.47.07.jpeg",
+      "image": null,
       "price": "5€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "23robadors-victor-carrascosa-038-jaume-ferrer-group-w-iannis-obiols-masa-kamaguchi-christian-smith-2027-01-07",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "VICTOR CARRASCOSA &#038; JAUME FERRER GROUP w/ IANNIS OBIOLS . MASA KAMAGUCHI . CHRISTIAN SMITH",
+      "start": "2027-01-07T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/victor-carrascosa-jaume-ferrer-group-w-iannis-obiols-masa-kamaguchi-christian-smith/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/7-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "la-vol-gudar-los-mals-menors-2027-01-08",
@@ -366,15 +454,37 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-alejandro-silverio-violeta-barrio-edgar-platon-alvaro-lopez-2027-01-08",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "ALEJANDRO SILVERIO . VIOLETA BARRIO . EDGAR PLATON . ALVARO LOPEZ",
+      "start": "2027-01-08T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/alejandro-silverio-violeta-barrio-edgar-platon-alvaro-lopez/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/8-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "l-heliogabal-minoria-montflorit-2027-01-08",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
       "title": "Minoria Montflorit",
       "start": "2027-01-08T20:30:00.000Z",
       "url": "https://www.heliogabal.com/minoria-montflorit/",
-      "image": null,
+      "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/Copia-de-Diseno-sin-titulo-3.jpg",
       "price": "8€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "23robadors-martin-hug-quartet-w-fede-alvarez-manuel-luque-joan-soler-2027-01-08",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "MARTIN HUG QUARTET w/ FEDE ALVAREZ . MANUEL LUQUE . JOAN SOLER",
+      "start": "2027-01-08T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/martin-hug-quartet-w-fede-alvarez-manuel-luque-joan-soler/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/8-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "la-vol-tronkas-ramona-flores-2027-01-09",
@@ -388,6 +498,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-ana-lorenzo-susana-escoda-frederico-vannini-ramon-olivares-2027-01-09",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "ANA LORENZO . SUSANA ESCODA . FREDERICO VANNINI . RAMON OLIVARES",
+      "start": "2027-01-09T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/ana-lorenzo-susana-escoda-frederico-vannini-ramon-olivares/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/9-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "l-heliogabal-ant-colony-monte-vista-drive-2027-01-09",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -399,6 +520,61 @@
       "source": "html-text-pattern"
     },
     {
+      "id": "23robadors-lidia-mora-violeta-barrio-isabel-marsol-victor-rosell-2027-01-10",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "LIDIA MORA . VIOLETA BARRIO . ISABEL MARSOL . VICTOR ROSELL",
+      "start": "2027-01-10T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/lidia-mora-violeta-barrio-isabel-marsol-victor-rosell/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/10-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-fran-carmona-noellia-lucas-joel-dionisio-agustin-espin-2027-01-11",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "FRAN CARMONA . NOELLIA LUCAS . JOEL DIONISIO . AGUSTIN  ESPIN",
+      "start": "2027-01-11T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/fran-carmona-noellia-lucas-joel-dionisio-agustin-espin/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/11-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-pau-reig-038-antonio-mazzei-2027-01-11",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "PAU REIG &#038; ANTONIO MAZZEI",
+      "start": "2027-01-11T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/pau-reig-antonio-mazzei/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/11-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-irene-zugaza-miranda-alfonso-berta-villa-exequiel-coria-2027-01-12",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "IRENE ZUGAZA . MIRANDA ALFONSO . BERTA VILLA . EXEQUIEL CORIA",
+      "start": "2027-01-12T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/irene-zugaza-miranda-alfonso-berta-villa-exequiel-coria/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/12-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-la-jam-de-jazz-w-around-the-space-band-2027-01-13",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "LA JAM DE JAZZ w/ AROUND THE SPACE BAND",
+      "start": "2027-01-13T21:00:00.000Z",
+      "url": "https://23robadors.com/calendari/la-jam-de-jazz-w-around-the-space-band-2/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/LA-JAM-DE-JAZZ.jpg",
+      "price": "5€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "diobar-luis-blanco-the-black-angels-presentacion-de-rehearsals-vol-ii-2027-01-14",
       "venue": "Diobar",
       "venueUrl": "https://diobarbcn.com",
@@ -408,6 +584,17 @@
       "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/4bfecedee6b830bf156f9c10b8f68c6feba47ea3/event_gallery_WhatsApp_Image_2026-12-11_at_18.58.58.jpeg?v=1797596137",
       "price": "10.32€",
       "source": "jsonld"
+    },
+    {
+      "id": "23robadors-monica-la-chicuela-pili-rodriguez-luis-cantarote-el-puchero-2027-01-14",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "MONICA LA CHICUELA . PILI RODRIGUEZ . LUIS CANTAROTE . EL  PUCHERO",
+      "start": "2027-01-14T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/monica-la-chicuela-pili-rodriguez-luis-cantarote-el-puchero/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/14-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "l-heliogabal-mateusagarra-i-els-nens-perduts-2027-01-14",
@@ -432,6 +619,28 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-vocal-jam-by-sara-lilu-w-alesander-pena-ot-granados-enric-fuster-2027-01-14",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "VOCAL JAM BY SARA LILU w/ ALESANDER PEÑA . OT GRANADOS . ENRIC FUSTER",
+      "start": "2027-01-14T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/vocal-jam-by-sara-lilu-w-alesander-pena-ot-granados-enric-fuster/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/14-JAM-VOCAL.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-isaias-sanchez-sandra-de-manuel-nito-oscar-soriano-2027-01-15",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "ISAIAS SANCHEZ . SANDRA DE MANUEL . NITO . OSCAR SORIANO",
+      "start": "2027-01-15T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/isaias-sanchez-sandra-de-manuel-nito-oscar-soriano-3/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/15-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "la-vol-roy-borland-2027-01-15",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -441,6 +650,17 @@
       "image": null,
       "price": "19.84€",
       "source": "html-selectors"
+    },
+    {
+      "id": "23robadors-chuli-plays-jackie-w-cesar-del-val-alejandro-esperanza-oscar-latorre-manuel-luque-luis-miranda-2027-01-15",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "«CHULI PLAYS JACKIE» w/ CESAR DEL VAL . ALEJANDRO ESPERANZA . OSCAR LATORRE .  MANUEL LUQUE . LUIS MIRANDA",
+      "start": "2027-01-15T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/chuli-plays-jackie-w-cesar-del-val-alejandro-esperanza-oscar-latorre-manuel-luque-luis-miranda/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/15-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "la-vol-chavalada-sound-presenta-for-your-information-montesco-2027-01-16",
@@ -454,6 +674,17 @@
       "source": "html-selectors"
     },
     {
+      "id": "23robadors-magda-mane-yaiza-de-los-muros-agustin-batista-albert-pons-antonio-villaverde-2027-01-16",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "MAGDA MAÑE . YAIZA DE LOS MUROS . AGUSTIN BATISTA . ALBERT PONS . ANTONIO VILLAVERDE",
+      "start": "2027-01-16T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/magda-mane-yaiza-de-los-muros-agustin-batista-albert-pons-antonio-villaverde/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/16-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "l-heliogabal-amante-laffon-finde-fantasma-2027-01-16",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -463,6 +694,61 @@
       "image": "https://www.heliogabal.com/wp-content/uploads/2026/12/AMANTE-LAFFON-FINDE-FANTASMA-barcelona-Mayte-Artica-1.png",
       "price": "12€",
       "source": "html-text-pattern"
+    },
+    {
+      "id": "23robadors-carmen-amador-ariadna-pajaro-isaac-barbero-tete-castilla-2027-01-17",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "CARMEN AMADOR . ARIADNA PAJARO . ISAAC BARBERO . TETE CASTILLA",
+      "start": "2027-01-17T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/carmen-amador-ariadna-pajaro-isaac-barbero-tete-castilla/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/17-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-ana-brenes-ana-lorenzo-kayoko-nakata-isabelle-laudenbach-2027-01-18",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "ANA BRENES . ANA LORENZO . KAYOKO NAKATA . ISABELLE LAUDENBACH",
+      "start": "2027-01-18T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/ana-brenes-ana-lorenzo-kayoko-nakata-isabelle-laudenbach/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/18-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-kic-barroc-presenta-entor-w-victor-carrascosa-pablo-martin-brady-lynch-kike-perez-2027-01-18",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "KIC BARROC PRESENTA “ENTOR” w/ VICTOR CARRASCOSA . PABLO MARTÍN . BRADY LYNCH . KIKE PÉREZ",
+      "start": "2027-01-18T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/kic-barroc-presenta-entor-w-victor-carrascosa-pablo-martin-brady-lynch-kike-perez/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/18-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-edgar-rodero-eri-fukuhara-ariadna-pajaro-javier-moreno-2027-01-19",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "EDGAR RODERO . ERI FUKUHARA . ARIADNA PAJARO . JAVIER MORENO",
+      "start": "2027-01-19T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/edgar-rodero-eri-fukuhara-ariadna-pajaro-javier-moreno/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/19-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-oye-w-jason-owen-juan-pablo-egusquiza-ken-ychicawa-2027-01-19",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "OYE w/ JASON OWEN . .JUAN PABLO EGUSQUIZA . KEN YCHICAWA",
+      "start": "2027-01-19T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/oye-w-jason-owen-juan-pablo-egusquiza-ken-ychicawa/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/19-JAZZ.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "la-vol-festival-empremtes-naia-2027-01-21",
