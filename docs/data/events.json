@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T12:31:37.577Z",
+  "generatedAt": "2026-12-23T12:04:33.150Z",
   "counts": {
     "robadors": 50,
     "deskomunal": 0,
-    "diobar": 7,
-    "marula": 4,
+    "diobar": 6,
+    "marula": 3,
     "cat": 0,
     "heliogabal": 40,
     "vol": 213
@@ -13,39 +13,6 @@
     "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403"
   },
   "events": [
-    {
-      "id": "diobar-concierto-de-navidad-8211-rockschool-barcelona-2026-12-22",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Concierto de Navidad &#8211; Rockschool Barcelona",
-      "start": "2026-12-22T18:00:00.000Z",
-      "url": "https://diobarbcn.com/event/concierto-de-navidad-rockschool-barcelona/",
-      "image": "http://diobarbcn.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.17.57.jpeg",
-      "price": null,
-      "source": "jsonld"
-    },
-    {
-      "id": "23robadors-lidia-mora-conchi-jimenez-pol-jimenez-victor-rosell-2026-12-22",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "LIDIA MORA . CONCHI JIMENEZ . POL JIMENEZ . VICTOR ROSELL",
-      "start": "2026-12-22T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/lidia-mora-conchi-jimenez-pol-jimenez-victor-rosell/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/22-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-ferran-rico-group-w-alvaro-ocon-juanito-saus-dylan-chandler-biel-roca-vicente-lopez-artur-ponsa-2026-12-22",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "FERRAN RICO GROUP w/ ÁLVARO OCÓN . JUANITO SAUS . DYLAN CHANDLER . BIEL ROCA . VICENTE LÓPEZ . ARTUR PONSÀ",
-      "start": "2026-12-22T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/ferran-rico-group-w-alvaro-ocon-juanito-saus-dylan-chandler-biel-roca-vicente-lopez-artur-ponsa/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/22-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
     {
       "id": "la-vol-ubaldo-les-espurnes-llucia-pla-2026-12-23",
       "venue": "La Vol",
@@ -725,28 +692,6 @@
       "start": "2027-01-18T22:00:00.000Z",
       "url": "https://23robadors.com/calendari/kic-barroc-presenta-entor-w-victor-carrascosa-pablo-martin-brady-lynch-kike-perez/",
       "image": "https://23robadors.com/wp-content/uploads/2026/12/18-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-edgar-rodero-eri-fukuhara-ariadna-pajaro-javier-moreno-2027-01-19",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "EDGAR RODERO . ERI FUKUHARA . ARIADNA PAJARO . JAVIER MORENO",
-      "start": "2027-01-19T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/edgar-rodero-eri-fukuhara-ariadna-pajaro-javier-moreno/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/19-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-oye-w-jason-owen-juan-pablo-egusquiza-ken-ychicawa-2027-01-19",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "OYE w/ JASON OWEN . .JUAN PABLO EGUSQUIZA . KEN YCHICAWA",
-      "start": "2027-01-19T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/oye-w-jason-owen-juan-pablo-egusquiza-ken-ychicawa/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/19-JAZZ.jpg",
       "price": "10€",
       "source": "tribe-events-api"
     },
