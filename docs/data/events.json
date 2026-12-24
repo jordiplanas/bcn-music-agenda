@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:04:33.150Z",
+  "generatedAt": "2026-12-24T12:13:36.763Z",
   "counts": {
     "robadors": 50,
     "deskomunal": 0,
@@ -7,45 +7,12 @@
     "marula": 3,
     "cat": 0,
     "heliogabal": 40,
-    "vol": 213
+    "vol": 216
   },
   "errors": {
     "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403"
   },
   "events": [
-    {
-      "id": "la-vol-ubaldo-les-espurnes-llucia-pla-2026-12-23",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Ubaldo & Les Espurnes + Llúcia Pla",
-      "start": "2026-12-23T19:45:00.000Z",
-      "url": "https://salavol.com/agenda/ubaldo-llucia-pla",
-      "image": null,
-      "price": "12/15€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "23robadors-around-the-space-band-w-miguel-villar-juan-pablo-balcazar-carlos-falanga-2026-12-23",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "AROUND THE SPACE BAND w/ MIGUEL VILLAR . JUAN PABLO BALCAZAR . CARLOS FALANGA",
-      "start": "2026-12-23T21:00:00.000Z",
-      "url": "https://23robadors.com/calendari/around-the-space-band-w-miguel-villar-juan-pablo-balcazar-carlos-falanga-46/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/10/LA-JAM.jpg",
-      "price": "5€",
-      "source": "tribe-events-api"
-    },
-    {
-      "id": "23robadors-tancat-2026-12-24",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "TANCAT",
-      "start": "2026-12-24T00:00:00.000Z",
-      "url": "https://23robadors.com/calendari/tancat-6/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/24.jpg",
-      "price": null,
-      "source": "tribe-events-api"
-    },
     {
       "id": "la-vol-valius-karaoke-de-nadal-2026-12-25",
       "venue": "La Vol",
@@ -465,17 +432,6 @@
       "source": "html-selectors"
     },
     {
-      "id": "23robadors-ana-lorenzo-susana-escoda-frederico-vannini-ramon-olivares-2027-01-09",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "ANA LORENZO . SUSANA ESCODA . FREDERICO VANNINI . RAMON OLIVARES",
-      "start": "2027-01-09T20:00:00.000Z",
-      "url": "https://23robadors.com/calendari/ana-lorenzo-susana-escoda-frederico-vannini-ramon-olivares/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/9-FLAM.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
-    {
       "id": "l-heliogabal-ant-colony-monte-vista-drive-2027-01-09",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -729,6 +685,17 @@
       "source": "html-text-pattern"
     },
     {
+      "id": "la-vol-players-night-alex-nef-goyo-the-ghoul-osg-playaz-scarface-johansson-2027-01-23",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Players night: Alex Nef + Goyo The Ghoul & Osg Playaz + Scarface Johansson",
+      "start": "2027-01-23T19:00:00.000Z",
+      "url": "https://salavol.com/agenda/players-night-alex-nef-goyo-the-ghoul-osg-playaz-scarface-johansson",
+      "image": null,
+      "price": "13/16€",
+      "source": "html-selectors"
+    },
+    {
       "id": "l-heliogabal-miniver-2027-01-29",
       "venue": "L'Heliogàbal",
       "venueUrl": "https://www.heliogabal.com",
@@ -748,6 +715,17 @@
       "url": "https://salavol.com/agenda/grumpys",
       "image": null,
       "price": "12€",
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-vol-avida-dollars-2027-01-30",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Avida Dollars",
+      "start": "2027-01-30T20:30:00.000Z",
+      "url": "https://salavol.com/agenda/avida-dollars",
+      "image": null,
+      "price": "14€",
       "source": "html-selectors"
     },
     {
@@ -913,6 +891,17 @@
       "url": "https://salavol.com/agenda/chavalada-sound-presenta-ashleys-henshin",
       "image": null,
       "price": "12€",
+      "source": "html-selectors"
+    },
+    {
+      "id": "la-vol-osserp-bocc-thanatopraxy-insorcism-2027-04-17",
+      "venue": "La Vol",
+      "venueUrl": "https://salavol.com",
+      "title": "Osserp + Bocc + Thanatopraxy + Insorcism",
+      "start": "2027-04-17T19:30:00.000Z",
+      "url": "https://salavol.com/agenda/osserp-bocc-thanatopraxy-insorcism",
+      "image": null,
+      "price": "15/18€",
       "source": "html-selectors"
     },
     {
