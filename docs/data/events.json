@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T12:00:39.310Z",
+  "generatedAt": "2026-12-26T11:31:52.410Z",
   "counts": {
     "robadors": 50,
     "deskomunal": 0,
-    "diobar": 6,
+    "diobar": 5,
     "marula": 3,
     "cat": 0,
     "heliogabal": 40,
@@ -13,50 +13,6 @@
     "lanau": "https://lanaubarcelona.es/ca/agenda/ -> HTTP 403"
   },
   "events": [
-    {
-      "id": "la-vol-valius-karaoke-de-nadal-2026-12-25",
-      "venue": "La Vol",
-      "venueUrl": "https://salavol.com",
-      "title": "Vàlius: karaoke de nadal",
-      "start": "2026-12-25T20:00:00.000Z",
-      "url": "https://salavol.com/agenda/valius-karaoke-de-nadal-2026",
-      "image": null,
-      "price": "15€",
-      "source": "html-selectors"
-    },
-    {
-      "id": "l-heliogabal-rita-valldeperas-2026-12-25",
-      "venue": "L'Heliogàbal",
-      "venueUrl": "https://www.heliogabal.com",
-      "title": "Rita Valldeperas",
-      "start": "2026-12-25T20:30:00.000Z",
-      "url": "https://www.heliogabal.com/rita-valldeperas/",
-      "image": "https://www.heliogabal.com/wp-content/uploads/2026/11/Rita-Valldeperas-3-Julius-Valldeperas-1-scaled.jpg",
-      "price": "15€",
-      "source": "html-text-pattern"
-    },
-    {
-      "id": "diobar-asalto-navideno-vol-25-2026-12-25",
-      "venue": "Diobar",
-      "venueUrl": "https://diobarbcn.com",
-      "title": "Asalto Navideño Vol.25",
-      "start": "2026-12-25T21:00:00.000Z",
-      "url": "https://diobarbcn.com/event/asalto-navideno-vol-25/",
-      "image": "https://d2il8hfach02z9.cloudfront.net/uploads/event/poster/2119f5d61e858b63074b14b0c5706d6983f01af3/event_gallery_AFICHE_ASALTO_NAVIDE%C3%91O.jpeg?v=1797897085",
-      "price": "10.32€",
-      "source": "jsonld"
-    },
-    {
-      "id": "23robadors-nadal-jazz-w-martin-leiton-camil-arcarazo-toni-saigi-andreu-pitarch-2026-12-25",
-      "venue": "23Robadors",
-      "venueUrl": "https://23robadors.com",
-      "title": "NADAL JAZZ w/ MARTIN LEITON . CAMIL ARCARAZO . TONI SAIGI . ANDREU PITARCH",
-      "start": "2026-12-25T22:00:00.000Z",
-      "url": "https://23robadors.com/calendari/nadal-jazz-w-martin-leiton-camil-arcarazo-toni-saigi-andreu-pitarch/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/25-JAZZ.jpg",
-      "price": "10€",
-      "source": "tribe-events-api"
-    },
     {
       "id": "23robadors-carmen-amador-isabel-marsol-ruben-heras-victor-rosell-2026-12-26",
       "venue": "23Robadors",
@@ -289,13 +245,24 @@
       "source": "html-text-pattern"
     },
     {
-      "id": "23robadors-monica-la-chicuela-pili-rodriguez-adan-perez-joni-sanchez-2027-01-04",
+      "id": "23robadors-carmen-amador-pili-rodriguez-adan-perez-joni-sanchez-2027-01-04",
       "venue": "23Robadors",
       "venueUrl": "https://23robadors.com",
-      "title": "MONICA LA CHICUELA . PILI RODRIGUEZ . ADAN PEREZ . JONI SANCHEZ",
+      "title": "CARMEN AMADOR . PILI RODRIGUEZ . ADAN PEREZ . JONI SANCHEZ",
       "start": "2027-01-04T20:00:00.000Z",
       "url": "https://23robadors.com/calendari/monica-la-chicuela-pili-rodriguez-adan-perez-joni-sanchez/",
-      "image": "https://23robadors.com/wp-content/uploads/2026/12/4-FLAM.jpg",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/4-FLAM-2.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
+      "id": "23robadors-ferran-rico-group-w-kquimi-saigi-rey-ponce-2027-01-04",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "FERRAN RICO GROUP w/ KQUIMI SAIGI . REY PONCE",
+      "start": "2027-01-04T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/ferran-rico-group-w-kquimi-saigi-rey-ponce/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/4-JAZZ.jpg",
       "price": "10€",
       "source": "tribe-events-api"
     },
@@ -762,6 +729,17 @@
       "source": "html-text-pattern"
     },
     {
+      "id": "23robadors-gorka-benitez-quartet-w-dani-perez-abel-boquera-david-xirgu-2027-01-22",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "GORKA BENÍTEZ QUARTET w/ DANI PÉREZ . ABEL BOQUERA . DAVID XIRGU",
+      "start": "2027-01-22T22:00:00.000Z",
+      "url": "https://23robadors.com/calendari/gorka-benitez-quartet-w-dani-perez-abel-boquera-david-xirgu/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/22-JAZZ-1.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
+    },
+    {
       "id": "la-vol-players-night-alex-nef-goyo-the-ghoul-osg-playaz-scarface-johansson-2027-01-23",
       "venue": "La Vol",
       "venueUrl": "https://salavol.com",
@@ -771,6 +749,17 @@
       "image": null,
       "price": "13/16€",
       "source": "html-selectors"
+    },
+    {
+      "id": "23robadors-ana-lorenzo-victor-ramos-pablo-marin-alvaro-lopez-2027-01-23",
+      "venue": "23Robadors",
+      "venueUrl": "https://23robadors.com",
+      "title": "ANA LORENZO . VICTOR RAMOS . PABLO MARIN . ALVARO  LOPEZ",
+      "start": "2027-01-23T20:00:00.000Z",
+      "url": "https://23robadors.com/calendari/ana-lorenzo-victor-ramos-pablo-marin-alvaro-lopez/",
+      "image": "https://23robadors.com/wp-content/uploads/2026/12/23-FLAM.jpg",
+      "price": "10€",
+      "source": "tribe-events-api"
     },
     {
       "id": "l-heliogabal-miniver-2027-01-29",
